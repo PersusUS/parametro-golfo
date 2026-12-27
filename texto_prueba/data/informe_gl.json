@@ -1,0 +1,932 @@
+{
+ "cobertura": [
+  {
+   "origen": "HuggingFaceFW/finewiki:data/glwiki",
+   "lotes": 22,
+   "gb_comprimidos_leidos": 0.24,
+   "gb_comprimidos_total": 0.24,
+   "fraccion_leida": 1.0,
+   "documentos_leidos": 213941
+  },
+  {
+   "origen": "HuggingFaceFW/fineweb-2:data/glg_Latn/train",
+   "lotes": 27,
+   "gb_comprimidos_leidos": 0.3,
+   "gb_comprimidos_total": 2.91,
+   "fraccion_leida": 0.103,
+   "documentos_leidos": 261000
+  }
+ ],
+ "documentos": [
+  {
+   "title": "Stuxnet",
+   "n13": 252,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Ruínas de Gede",
+   "n13": 4906,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Fonte da praza do Ferro",
+   "n13": 1039,
+   "n13_encontrados": 1,
+   "fraccion": 0.001,
+   "ejemplo": [
+    "do mosteiro de santo estevo de ribas de sil en nogueira de ramuín"
+   ]
+  },
+  {
+   "title": "Ixodes",
+   "n13": 320,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Patrimonio da Humanidade en Libia",
+   "n13": 285,
+   "n13_encontrados": 32,
+   "fraccion": 0.1123,
+   "ejemplo": [
+    "a súa candidatura as candidaturas para a lista do patrimonio mundial só se",
+    "ademais dos sitios inscritos na lista do patrimonio da humanidade os estados membros",
+    "as candidaturas para a lista do patrimonio mundial só se aceptan se o"
+   ]
+  },
+  {
+   "title": "Hugo Vallejo",
+   "n13": 348,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Aechmophorus occidentalis",
+   "n13": 1611,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Cortes de Santiago de Compostela e A Coruña",
+   "n13": 1356,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Igrexas de madeira da parte eslovaca dos Cárpatos",
+   "n13": 932,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Umar Sadiq",
+   "n13": 683,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Concepción Losada Vázquez",
+   "n13": 727,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Ferran Torres",
+   "n13": 1748,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Mina de Valborraz",
+   "n13": 1606,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Eisbären Juniors Berlin Frauen",
+   "n13": 514,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "José Manuel Losada",
+   "n13": 1665,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "El Triangle",
+   "n13": 911,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Pobo osage",
+   "n13": 9547,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "The Dog Stars (filme de 2026)",
+   "n13": 724,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Louis C. West",
+   "n13": 539,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Kuldīga",
+   "n13": 1889,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Edin Terzić",
+   "n13": 522,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Receptor muscarínico",
+   "n13": 1867,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Pablo García Taboada",
+   "n13": 320,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "J. Hewitt Judd",
+   "n13": 493,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Raúl del Pozo",
+   "n13": 562,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Praia-barreira-lagoon",
+   "n13": 586,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Clina (bioloxía)",
+   "n13": 3056,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Richard Sheepshanks",
+   "n13": 412,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Fibra de estrés",
+   "n13": 1592,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "El Páramo (comarca agraria)",
+   "n13": 484,
+   "n13_encontrados": 1,
+   "fraccion": 0.0021,
+   "ejemplo": [
+    "da provincia de león na comunidade autónoma de castela e león atópase na"
+   ]
+  },
+  {
+   "title": "Relacións Colombia-España",
+   "n13": 1155,
+   "n13_encontrados": 6,
+   "fraccion": 0.0052,
+   "ejemplo": [
+    "1822 no actual territorio de colombia e en 1823 en venezuela o territorio",
+    "actual territorio de colombia e en 1823 en venezuela o territorio do vicerreinado",
+    "derrotada en 1822 no actual territorio de colombia e en 1823 en venezuela"
+   ]
+  },
+  {
+   "title": "Kvarken",
+   "n13": 700,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Primeiro ministro de Afganistán",
+   "n13": 614,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Síntese orgánica",
+   "n13": 1617,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Dandy's World",
+   "n13": 838,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Percepción",
+   "n13": 1428,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Diisopropil fluorofosfato",
+   "n13": 606,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Luang Prabang",
+   "n13": 1011,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Ksar de Ait Ben Haddu",
+   "n13": 554,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Leonel C. Panosh",
+   "n13": 428,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Nuclear Throne",
+   "n13": 809,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Vulnerabilidade de día cero",
+   "n13": 278,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Parque nacional dos Montes Ruwenzori",
+   "n13": 531,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Patrimonio da Humanidade en Omán",
+   "n13": 352,
+   "n13_encontrados": 33,
+   "fraccion": 0.0938,
+   "ejemplo": [
+    "a organización das nacións unidas para a educación a ciencia e a cultura",
+    "a súa candidatura as candidaturas para a lista do patrimonio mundial só se",
+    "ademais dos sitios inscritos na lista do patrimonio mundial os estados membros poden"
+   ]
+  },
+  {
+   "title": "Pastora Imperio",
+   "n13": 1040,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Premio Oceanos",
+   "n13": 400,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Oksana Chusovitina",
+   "n13": 255,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Guillermo Fernández Romo",
+   "n13": 428,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Converxencia de Independentes de Padrón",
+   "n13": 327,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Mohammed bin Salman",
+   "n13": 8139,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Parque nacional da selva impenetrable de Bwindi",
+   "n13": 1642,
+   "n13_encontrados": 3,
+   "fraccion": 0.0018,
+   "ejemplo": [
+    "das nacións unidas para a educación a ciencia e a cultura unesco a",
+    "organización das nacións unidas para a educación a ciencia e a cultura unesco",
+    "pola organización das nacións unidas para a educación a ciencia e a cultura"
+   ]
+  },
+  {
+   "title": "Xenadio de Astorga",
+   "n13": 476,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Patrimonio da Humanidade en Paquistán",
+   "n13": 288,
+   "n13_encontrados": 27,
+   "fraccion": 0.0938,
+   "ejemplo": [
+    "ademais dos sitios inscritos na lista do patrimonio mundial os estados membros poden",
+    "convención do patrimonio mundial da unesco establecida en 1972 o patrimonio cultural está",
+    "da organización das nacións unidas para a educación a ciencia e a cultura"
+   ]
+  },
+  {
+   "title": "Frank H. Norton",
+   "n13": 368,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Marika Somogyi",
+   "n13": 293,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Umm el-Jimal",
+   "n13": 2436,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Sayago",
+   "n13": 409,
+   "n13_encontrados": 1,
+   "fraccion": 0.0024,
+   "ejemplo": [
+    "da provincia de zamora na comunidade autónoma de castela e león españa ocupa"
+   ]
+  },
+  {
+   "title": "George S. Cuhaj",
+   "n13": 371,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Marcel de Marchéville",
+   "n13": 536,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Ròmul Bosch i Alsina",
+   "n13": 534,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Noé Carrillo",
+   "n13": 470,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Montaña de Riaño",
+   "n13": 497,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Mario Capecchi",
+   "n13": 1196,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Detroit: Become Human",
+   "n13": 3305,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "María Teresa Roca de Togores",
+   "n13": 536,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Gran Premio de Barcelona-Cataluña de 2026",
+   "n13": 2956,
+   "n13_encontrados": 45,
+   "fraccion": 0.0152,
+   "ejemplo": [
+    "00 hora local utc 2 e determinou a orde da grella de saída",
+    "16 00 hora local utc 2 e determinou a orde da grella de",
+    "a segunda sesión de práctica libre celebrouse o mesmo día ás 17 00"
+   ]
+  },
+  {
+   "title": "Malaconótidos",
+   "n13": 787,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Vireónidos",
+   "n13": 571,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Victoria Cirlot",
+   "n13": 684,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Modelos de enfermidades humanas isoxénicos",
+   "n13": 709,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Presidente dos Estados Unidos de América",
+   "n13": 504,
+   "n13_encontrados": 9,
+   "fraccion": 0.0179,
+   "ejemplo": [
+    "22 de febreiro en lembranza da data de nacemento de george washington o",
+    "da data de nacemento de george washington o primeiro presidente celébrase o día",
+    "data de nacemento de george washington o primeiro presidente celébrase o día dos"
+   ]
+  },
+  {
+   "title": "LHCb",
+   "n13": 658,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Pierre Babut",
+   "n13": 491,
+   "n13_encontrados": 34,
+   "fraccion": 0.0692,
+   "ejemplo": [
+    "1933 cando a viúva de pierre babut decidiu honrar a memoria deste a",
+    "a súa concepción remóntase a tres anos antes en 1933 cando a viúva",
+    "a tres anos antes en 1933 cando a viúva de pierre babut decidiu"
+   ]
+  },
+  {
+   "title": "Umia CF",
+   "n13": 284,
+   "n13_encontrados": 8,
+   "fraccion": 0.0282,
+   "ejemplo": [
+    "0 tempadas en segunda división 0 tempadas en segunda división b 0 tempadas",
+    "división 0 tempadas en segunda división 0 tempadas en segunda división b 0",
+    "en primeira división 0 tempadas en segunda división 0 tempadas en segunda división"
+   ]
+  },
+  {
+   "title": "New York Galicia",
+   "n13": 377,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Göreme",
+   "n13": 416,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Sun Ra",
+   "n13": 1484,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Francesc Martorell i Peña",
+   "n13": 722,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "WannaCry",
+   "n13": 467,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Billete funerario",
+   "n13": 406,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Karlovy Vary",
+   "n13": 1879,
+   "n13_encontrados": 1,
+   "fraccion": 0.0005,
+   "ejemplo": [
+    "de carlos iv emperador do sacro imperio romano xermánico e rei de bohemia"
+   ]
+  },
+  {
+   "title": "Iago Prada",
+   "n13": 578,
+   "n13_encontrados": 2,
+   "fraccion": 0.0035,
+   "ejemplo": [
+    "superior en realización de audiovisuais e espectáculos pola escola de imaxe e son",
+    "técnico superior en realización de audiovisuais e espectáculos pola escola de imaxe e"
+   ]
+  },
+  {
+   "title": "Etiqueta FLAG",
+   "n13": 569,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Julien Guey",
+   "n13": 405,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Proteína que se une á actina",
+   "n13": 647,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Santi Samanes",
+   "n13": 355,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Pierre-Antoine de Rascas de Bagarris",
+   "n13": 580,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Germán Calvillo",
+   "n13": 440,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Ferae",
+   "n13": 601,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Jules de Chestret",
+   "n13": 819,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "José Rivada Novoa",
+   "n13": 364,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Represión na zona republicana durante a guerra civil española",
+   "n13": 4352,
+   "n13_encontrados": 4,
+   "fraccion": 0.0009,
+   "ejemplo": [
+    "a hexemonía que tiña a igrexa católica en todos os aspectos da vida",
+    "foi a hexemonía que tiña a igrexa católica en todos os aspectos da",
+    "hexemonía que tiña a igrexa católica en todos os aspectos da vida pública"
+   ]
+  },
+  {
+   "title": "Meroë",
+   "n13": 1562,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Semana Santa en Sevilla",
+   "n13": 8376,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Procesións da Semana Santa de Sevilla",
+   "n13": 20730,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Gran Premio de España de 2026",
+   "n13": 592,
+   "n13_encontrados": 27,
+   "fraccion": 0.0456,
+   "ejemplo": [
+    "00 hora local utc 2 e determinou a orde da grella de saída",
+    "16 00 hora local utc 2 e determinou a orde da grella de",
+    "a segunda sesión de adestramentos libres celebrouse o mesmo día ás 17 00"
+   ]
+  },
+  {
+   "title": "GreedFall: The Dying World",
+   "n13": 598,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Túbulo T",
+   "n13": 2058,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Josefina de la Torre",
+   "n13": 1297,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Monumentos históricos en Makli, Thatta",
+   "n13": 1300,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Maquinna",
+   "n13": 880,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Alfabeto osage",
+   "n13": 754,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "José Rodrigues Miguéis",
+   "n13": 848,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Higroscopia",
+   "n13": 662,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Francisco Codera y Zaidín",
+   "n13": 1002,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Jean Luc Maréchal",
+   "n13": 412,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Usuario, usuaria (informática)",
+   "n13": 308,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Escorial (revista)",
+   "n13": 1008,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Psidium oligospermum",
+   "n13": 424,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Bergantiños Fútbol Club (feminino)",
+   "n13": 575,
+   "n13_encontrados": 128,
+   "fraccion": 0.2226,
+   "ejemplo": [
+    "105 x 65 metros o estadio está situado no polígono industrial de bértoa",
+    "2001 e cunha superficie de céspede artificial de 105 x 65 metros o",
+    "2016 o bergantiños anunciou que crearía de xeito conxunto coas escolas luis calvo"
+   ]
+  },
+  {
+   "title": "Pluribus",
+   "n13": 301,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Venera 13",
+   "n13": 1280,
+   "n13_encontrados": 1,
+   "fraccion": 0.0008,
+   "ejemplo": [
+    "e unha antena de alta ganancia de 1 6 m de diámetro no"
+   ]
+  },
+  {
+   "title": "Javier Santaolalla",
+   "n13": 483,
+   "n13_encontrados": 1,
+   "fraccion": 0.0021,
+   "ejemplo": [
+    "orde civil de afonso x o sabio coa categoría de encomenda con placa"
+   ]
+  },
+  {
+   "title": "David R. Sear",
+   "n13": 543,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Transporte marítimo",
+   "n13": 884,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Folga mineira de Asturias de 1962",
+   "n13": 1000,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Hilaria",
+   "n13": 800,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Amblyornis inornata",
+   "n13": 439,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Lucca Comics & Games",
+   "n13": 362,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Sildenafilo",
+   "n13": 3200,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Museo de Wiesbaden",
+   "n13": 3064,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  }
+ ]
+}

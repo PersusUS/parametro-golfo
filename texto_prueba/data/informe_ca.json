@@ -1,0 +1,822 @@
+{
+ "cobertura": [
+  {
+   "origen": "HuggingFaceFW/finewiki:data/cawiki",
+   "lotes": 23,
+   "gb_comprimidos_leidos": 0.3,
+   "gb_comprimidos_total": 1.29,
+   "fraccion_leida": 0.232,
+   "documentos_leidos": 222290
+  },
+  {
+   "origen": "HuggingFaceFW/fineweb-2:data/cat_Latn/train",
+   "lotes": 30,
+   "gb_comprimidos_leidos": 0.3,
+   "gb_comprimidos_total": 18.5,
+   "fraccion_leida": 0.016,
+   "documentos_leidos": 278414
+  }
+ ],
+ "documentos": [
+  {
+   "title": "Benson Boone",
+   "n13": 881,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Xenofília",
+   "n13": 798,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Renaixement alemany",
+   "n13": 6245,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Declaració d'Independència d'Haití",
+   "n13": 1444,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Robot de Sherwood",
+   "n13": 1647,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Hallowarrior",
+   "n13": 737,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Escàndol d'espionatge de Jensen Huang",
+   "n13": 6960,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Toru Dutt",
+   "n13": 1287,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Art del País Valencià",
+   "n13": 3883,
+   "n13_encontrados": 89,
+   "fraccion": 0.0229,
+   "ejemplo": [
+    "1482 1498 de l arquitecte pere compte declarada patrimoni de la humanitat per",
+    "1498 de l arquitecte pere compte declarada patrimoni de la humanitat per la",
+    "1931 junt amb la dama d elx és una de les troballes més"
+   ]
+  },
+  {
+   "title": "Corpus oral dialectal",
+   "n13": 806,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Gegants vells de Girona",
+   "n13": 502,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Sant Cristòfol de Vallfogona",
+   "n13": 675,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Equacions d'estat cúbiques",
+   "n13": 4199,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Gegants de Llinars del Vallès",
+   "n13": 803,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Olivia Bay",
+   "n13": 390,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Anomalia quiral",
+   "n13": 2279,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Conflicte del Panjshir",
+   "n13": 1419,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Anàlisi dinàmica de programes",
+   "n13": 1034,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Transformada inversa de Belinski-Zakharov",
+   "n13": 653,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Olivier Le Cour Grandmaison",
+   "n13": 1446,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Mercè d'Argila i Niqui",
+   "n13": 1325,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Impressió 3D amb llit de pols i capçal d'injecció de tinta",
+   "n13": 1040,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Carrer de vòrtex de von Kárman",
+   "n13": 1563,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Ragebait",
+   "n13": 2602,
+   "n13_encontrados": 3,
+   "fraccion": 0.0012,
+   "ejemplo": [
+    "a l oficina de l alt comissionat de les nacions unides per als",
+    "l oficina de l alt comissionat de les nacions unides per als drets",
+    "oficina de l alt comissionat de les nacions unides per als drets humans"
+   ]
+  },
+  {
+   "title": "Anna Howard Shaw",
+   "n13": 2109,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Cambrer (dignitat eclesiàstica)",
+   "n13": 1265,
+   "n13_encontrados": 176,
+   "fraccion": 0.1391,
+   "ejemplo": [
+    "1269 però guillem de banyeres va recórrer la seva causa a la cúria",
+    "1275 l arquebisbe bernat d olivella va repartir les rendes que fins aleshores",
+    "a favor del reclamant el 1269 però guillem de banyeres va recórrer la"
+   ]
+  },
+  {
+   "title": "Milícia Nacional (Espanya)",
+   "n13": 3089,
+   "n13_encontrados": 1,
+   "fraccion": 0.0003,
+   "ejemplo": [
+    "la revolució de 1868 que va posar fi al regnat d isabel ii"
+   ]
+  },
+  {
+   "title": "Copa FA 1879–80",
+   "n13": 264,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Scherzo capriccioso",
+   "n13": 2542,
+   "n13_encontrados": 1,
+   "fraccion": 0.0004,
+   "ejemplo": [
+    "flautí 2 flautes 2 oboès corn anglès 2 clarinets clarinet baix 2 fagots"
+   ]
+  },
+  {
+   "title": "Ignasi Romañà i Suarí",
+   "n13": 764,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Etiquetatge de fertilitzants",
+   "n13": 845,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Gegants de Saragossa",
+   "n13": 597,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Port d'Otsondo",
+   "n13": 1337,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Microgestió",
+   "n13": 1150,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "3D Systems",
+   "n13": 2002,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Carme Travesset i Travesset",
+   "n13": 544,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "The Convert",
+   "n13": 421,
+   "n13_encontrados": 8,
+   "fraccion": 0.019,
+   "ejemplo": [
+    "al festival internacional de cinema de toronto el 7 de setembre de 2023",
+    "es va estrenar al festival internacional de cinema de toronto el 7 de",
+    "estrenar al festival internacional de cinema de toronto el 7 de setembre de"
+   ]
+  },
+  {
+   "title": "Tas-Silġ",
+   "n13": 1139,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Pseudolul·lisme alquímic",
+   "n13": 1504,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Manuel Rico",
+   "n13": 532,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Conn-Selmer",
+   "n13": 1640,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Der Evangelimann",
+   "n13": 979,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Manfred Honeck",
+   "n13": 916,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Fontane di Roma",
+   "n13": 2935,
+   "n13_encontrados": 4,
+   "fraccion": 0.0014,
+   "ejemplo": [
+    "flautí 2 flautes 2 oboès corn anglès 2 clarinets clarinet baix 2 fagots",
+    "formada per flautí 2 flautes 2 oboès corn anglès 2 clarinets clarinet baix",
+    "orquestra formada per flautí 2 flautes 2 oboès corn anglès 2 clarinets clarinet"
+   ]
+  },
+  {
+   "title": "Palestrina (Pfitzner)",
+   "n13": 4316,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Live Fast and Prosper",
+   "n13": 868,
+   "n13_encontrados": 53,
+   "fraccion": 0.0611,
+   "ejemplo": [
+    "a desenes de milers d anys llum de distància de la resta de",
+    "al quadrant delta a desenes de milers d anys llum de distància de",
+    "al segle xxiv la sèrie segueix les aventures de la tripulació de la"
+   ]
+  },
+  {
+   "title": "Zincat mecànic",
+   "n13": 857,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Miguel González Garcés",
+   "n13": 968,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Chavisme",
+   "n13": 783,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Cross-Border Interbank Payment System",
+   "n13": 1251,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Susanna Egri",
+   "n13": 544,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Marie-Louise O'Murphy",
+   "n13": 3082,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Tahmoh Penikett",
+   "n13": 999,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Suite Turandot",
+   "n13": 962,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Funció d'entropia binària",
+   "n13": 697,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Relació senyal-interferència més soroll",
+   "n13": 870,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Ostern",
+   "n13": 815,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Pozo de Quilmes",
+   "n13": 910,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Jamie Hewlett",
+   "n13": 1280,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Calvo Sotelo (1938)",
+   "n13": 900,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Simfonisme europeu de principis del segle XX",
+   "n13": 3087,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Adhesiu (missatgeria)",
+   "n13": 717,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Fidelity Magellan Fund",
+   "n13": 1474,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Nikolai Voznesenski",
+   "n13": 1083,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Terratrèmol de Sicília de 1693",
+   "n13": 2263,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Guineueta Vella",
+   "n13": 1103,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Vladyslav Heraskevych",
+   "n13": 1290,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Cydnus aterrimus",
+   "n13": 742,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "La nit de les corbates",
+   "n13": 585,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Full Phil",
+   "n13": 440,
+   "n13_encontrados": 4,
+   "fraccion": 0.0091,
+   "ejemplo": [
+    "10 a metacritic que utilitza una mitjana ponderada la pel lícula té una",
+    "a metacritic que utilitza una mitjana ponderada la pel lícula té una puntuació",
+    "al lloc web agregador de ressenyes rotten tomatoes la pel lícula té una"
+   ]
+  },
+  {
+   "title": "Ewa Płonka",
+   "n13": 1123,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Intermedi de reacció",
+   "n13": 977,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Lluís Castaldo i París",
+   "n13": 1006,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "USS Pennsylvania (BB-38)",
+   "n13": 9190,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Protestes a Geòrgia de 1956",
+   "n13": 2750,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Espectroscòpia d'infraroig proper",
+   "n13": 2853,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Capítol 7, Títol 11, Codi dels Estats Units",
+   "n13": 2241,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Prefectura del pretori d'Il·líria",
+   "n13": 2001,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Distribució unitària de Weibull",
+   "n13": 603,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Barbara Grosz",
+   "n13": 681,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Mickey Marcus",
+   "n13": 1913,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Enguerrand de Marigny",
+   "n13": 1155,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Zona especial de Rung Sat",
+   "n13": 1138,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Problemes de la Flota",
+   "n13": 5063,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Perímetre de cintura",
+   "n13": 591,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Torrelisa",
+   "n13": 1469,
+   "n13_encontrados": 5,
+   "fraccion": 0.0034,
+   "ejemplo": [
+    "del diccionario geográfico estadístico histórico de españa y sus posesiones de ultramar de",
+    "diccionario geográfico estadístico histórico de españa y sus posesiones de ultramar de pascual",
+    "estadístico histórico de españa y sus posesiones de ultramar de pascual madoz de"
+   ]
+  },
+  {
+   "title": "Euskal Langileen Ezkerra",
+   "n13": 903,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Prometheus (Liszt)",
+   "n13": 1871,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Efectes del canvi climàtic en la producció de vi",
+   "n13": 1099,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Critical Care (Star Trek: Voyager)",
+   "n13": 798,
+   "n13_encontrados": 49,
+   "fraccion": 0.0614,
+   "ejemplo": [
+    "a desenes de milers d anys llum de distància de la resta de",
+    "al quadrant delta a desenes de milers d anys llum de distància de",
+    "al segle xxiv la sèrie segueix les aventures de la tripulació de la"
+   ]
+  },
+  {
+   "title": "Pop Mart",
+   "n13": 1250,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Central Bank of India",
+   "n13": 599,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Elizabeth Eleanor D'Arcy Gaw",
+   "n13": 1061,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Anàlisi estàtica de programes",
+   "n13": 1459,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Sugon",
+   "n13": 458,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Orquestra Estatal de Baviera",
+   "n13": 845,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Simfonia en si bemoll major (Chausson)",
+   "n13": 3562,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Bum (Doctor Who)",
+   "n13": 2016,
+   "n13_encontrados": 1,
+   "fraccion": 0.0005,
+   "ejemplo": [
+    "de la sèrie de televisió de ciència ficció britànica doctor who va ser"
+   ]
+  },
+  {
+   "title": "Quartet de corda núm. 2 (Mendelssohn)",
+   "n13": 2564,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Abdallah Al-Khatib",
+   "n13": 533,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Seguiment web",
+   "n13": 974,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Napoli – New York",
+   "n13": 867,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Fotyen Tesfay Haiylu",
+   "n13": 324,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Pinus henryi",
+   "n13": 912,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Toshifumi Suzuki",
+   "n13": 544,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Anas Laghrari",
+   "n13": 587,
+   "n13_encontrados": 1,
+   "fraccion": 0.0017,
+   "ejemplo": [
+    "després de la sentència del tribunal de justícia de la unió europea sobre"
+   ]
+  },
+  {
+   "title": "Aldarulls de la cafeteria Compton's",
+   "n13": 3461,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Borsa de Bombai",
+   "n13": 689,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  }
+ ]
+}

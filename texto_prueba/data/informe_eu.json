@@ -1,0 +1,1188 @@
+{
+ "cobertura": [
+  {
+   "origen": "HuggingFaceFW/finewiki:data/euwiki",
+   "lotes": 46,
+   "gb_comprimidos_leidos": 0.25,
+   "gb_comprimidos_total": 0.25,
+   "fraccion_leida": 1.0,
+   "documentos_leidos": 454025
+  },
+  {
+   "origen": "HuggingFaceFW/fineweb-2:data/eus_Latn/train",
+   "lotes": 25,
+   "gb_comprimidos_leidos": 0.3,
+   "gb_comprimidos_total": 1.89,
+   "fraccion_leida": 0.158,
+   "documentos_leidos": 248000
+  }
+ ],
+ "documentos": [
+  {
+   "title": "Discogs",
+   "n13": 857,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Aipatze eskubide",
+   "n13": 368,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Lucy Wills",
+   "n13": 1800,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "PutoMikel",
+   "n13": 283,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Segismundo Casado",
+   "n13": 674,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Kubako Irrati eta Telebista Institutua",
+   "n13": 912,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "PN juntura",
+   "n13": 1595,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Dinora Doudtchitzky Abramson",
+   "n13": 1561,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Eneritz Arbelaitz Sarasti",
+   "n13": 509,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Cherien Dabis",
+   "n13": 364,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Finantza-tresna",
+   "n13": 685,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Natacha Seseña",
+   "n13": 1116,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Margaret Dick",
+   "n13": 1173,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Carol P. Christ",
+   "n13": 1353,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Elena Reygadas",
+   "n13": 485,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Piperi",
+   "n13": 1685,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Mary Hayden",
+   "n13": 799,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Brasil-Alemania (2014ko Munduko Futbol Txapelketa)",
+   "n13": 1400,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Valentina Kashuba",
+   "n13": 293,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Maider Etxaniz De Lucas",
+   "n13": 437,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Uhin-ekuazio",
+   "n13": 1982,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Dorretxeak eta gazteluak Euskal Herrian",
+   "n13": 3938,
+   "n13_encontrados": 746,
+   "fraccion": 0.1894,
+   "ejemplo": [
+    "1 40 m ko lodiera zuten hormek ez da bere iraganeko handitasunetik ezer",
+    "11 20 m altuera 20 m koa da almenez burutua dago eta angeluetan",
+    "11 m inguru 1 30 m ko lodierako hormak ditu eta 21 m"
+   ]
+  },
+  {
+   "title": "Ana Laborde Marqueze",
+   "n13": 173,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "2 Formula",
+   "n13": 1153,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Frédéric Peiremans",
+   "n13": 747,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Jose Ramon Goikoetxea",
+   "n13": 524,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Laida Valderrama Crujeiras",
+   "n13": 469,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Ayla Akat Ata",
+   "n13": 516,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Jeralean Talley",
+   "n13": 400,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Shigeyo Nakachi",
+   "n13": 410,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Ángeles Muñiz",
+   "n13": 403,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Adam Harris",
+   "n13": 319,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Bianca Tchoubar",
+   "n13": 660,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Japoniako Itsas Armada Ministerioa",
+   "n13": 465,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Chérifa",
+   "n13": 320,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Berna Gonzalez Harbour",
+   "n13": 339,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Ignacia Supepí Cuasase",
+   "n13": 289,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Augusto Miranda y Godoy",
+   "n13": 1698,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Andréa Guiot",
+   "n13": 592,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Elias Frank",
+   "n13": 539,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Îlham Ehmed",
+   "n13": 326,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Monestrell",
+   "n13": 979,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Rina Morelli",
+   "n13": 1252,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Asiriologia",
+   "n13": 771,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Samantha Power",
+   "n13": 643,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Jaime Gómez-Obregón",
+   "n13": 1155,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Geneviève Jourdain",
+   "n13": 576,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Elena Musmanno",
+   "n13": 2608,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Josep Vallverdú i Aixalà",
+   "n13": 772,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Alice Ruiz",
+   "n13": 498,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Bella Abzug",
+   "n13": 820,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Emilio Sagi",
+   "n13": 1510,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Estatu kapitalista",
+   "n13": 882,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Reem Al-Hajajreh",
+   "n13": 641,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Francine Rivers",
+   "n13": 213,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Blanche Bingley",
+   "n13": 745,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Enrique Vila-Matas",
+   "n13": 614,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Victoria Kamhi",
+   "n13": 409,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Cécile Roumiguière",
+   "n13": 789,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "John Bauer",
+   "n13": 301,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Sare elektriko adimendun",
+   "n13": 1136,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Irom Chanu Sharmila",
+   "n13": 1183,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Connachteko irlandera",
+   "n13": 645,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Indira Huilca",
+   "n13": 471,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "2015eko Trentinoko Giroa",
+   "n13": 236,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "2025eko Euskadiko Traineru Txapelketa",
+   "n13": 183,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Radhia Cousot",
+   "n13": 397,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Keisha Lance Bottoms",
+   "n13": 298,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Bi espiritu",
+   "n13": 409,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "RefWorks",
+   "n13": 463,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Víctor de Aldama",
+   "n13": 617,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Judith Prat",
+   "n13": 1547,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Anuradha Koirala",
+   "n13": 382,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "2026ko Aragoiko Gorteetarako hauteskundeak",
+   "n13": 520,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Albany (abeslaria)",
+   "n13": 579,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Kiki Mordi",
+   "n13": 514,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Lurmuturreko Bidea",
+   "n13": 577,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Vicente Costalago",
+   "n13": 858,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "James Cooken bigarren itsasbidaia",
+   "n13": 1570,
+   "n13_encontrados": 1510,
+   "fraccion": 0.9618,
+   "ejemplo": [
+    "000 l garagardoa 6 350 l edari alkoholdunak 900 kg sebo eta 900",
+    "1 45 kg pisatzen zuen bidaian beste hiru erloju ere eraman zituzten john",
+    "10 ko latitudera iritsiz 106 54 ko mendebaldean cookek miaketa handi batzuk egin"
+   ]
+  },
+  {
+   "title": "Hargin bizkaitarrak",
+   "n13": 788,
+   "n13_encontrados": 2,
+   "fraccion": 0.0025,
+   "ejemplo": [
+    "joan olozaga martin armendia pedro mendiola andres leturiondo pedro ibarra joan emasabel martin",
+    "olozaga martin armendia pedro mendiola andres leturiondo pedro ibarra joan emasabel martin agirre"
+   ]
+  },
+  {
+   "title": "Olga Pericet",
+   "n13": 541,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Pilar Paz Pasamar",
+   "n13": 1883,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Júlia Ramalho",
+   "n13": 322,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Carmen Sánchez Lozano",
+   "n13": 358,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Aline Kuppenheim",
+   "n13": 570,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Paz Errázuriz",
+   "n13": 1486,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Tejshree Thapa",
+   "n13": 685,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "2026ko Munduko Futbol Txapelketako A taldea",
+   "n13": 303,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Kazakhstango hizkuntza-patruilak",
+   "n13": 270,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "La Macanita",
+   "n13": 878,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Cecília Meireles",
+   "n13": 638,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Prerana Deshpande",
+   "n13": 318,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Larruzko paleta trinketean binaka",
+   "n13": 1918,
+   "n13_encontrados": 103,
+   "fraccion": 0.0537,
+   "ejemplo": [
+    "13 5cm neurtu behar du paletaren lodiera 2 3cm koa da paletak 550",
+    "4 6 4 8cm ko diametroa dute nukleoak 18 20g ko pisua du",
+    "50cm ko luzeera izan dezake eta bere zatirik zabalenean goialdean 13 5cm neurtu"
+   ]
+  },
+  {
+   "title": "Kathleen M. Adams",
+   "n13": 639,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Silvia Rivera Cusicanqui",
+   "n13": 718,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Joseph Goebbelsen kabinetea",
+   "n13": 729,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Chetan Bhagat",
+   "n13": 548,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Isabel de Saavedra",
+   "n13": 943,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Manuela Infante",
+   "n13": 386,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Lezoko ikastola",
+   "n13": 1907,
+   "n13_encontrados": 2,
+   "fraccion": 0.001,
+   "ejemplo": [
+    "eskolaurreko haurren irakaskuntzara mugatu bazen ere bistan da oso garrantzitsua izan zela eskola",
+    "haurren irakaskuntzara mugatu bazen ere bistan da oso garrantzitsua izan zela eskola hau"
+   ]
+  },
+  {
+   "title": "Nina Hard",
+   "n13": 378,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "William Zabka",
+   "n13": 345,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Rasa Leleivytė",
+   "n13": 442,
+   "n13_encontrados": 2,
+   "fraccion": 0.0045,
+   "ejemplo": [
+    "bere kirol ibilbidean postu hauek lortu ditu emakumezkoen itzuli handietan eta errepideko munduko",
+    "kirol ibilbidean postu hauek lortu ditu emakumezkoen itzuli handietan eta errepideko munduko txapelketetan"
+   ]
+  },
+  {
+   "title": "Odile Croissant",
+   "n13": 986,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Hélène Sparrow",
+   "n13": 1510,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Greg MacLeod",
+   "n13": 745,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Anastasio Arginzoniz Urkiza",
+   "n13": 610,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Frances Kirwan",
+   "n13": 381,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Silvina Molina",
+   "n13": 397,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Fauzia Gailani",
+   "n13": 487,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Nilofar Ibrahimi",
+   "n13": 299,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Corrosion of Conformity",
+   "n13": 2077,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Vasilija Vukotić",
+   "n13": 624,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Arden Eversmeyer",
+   "n13": 390,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Aldizkatze",
+   "n13": 2061,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Eskrima 1924ko Udako Olinpiar Jokoetan",
+   "n13": 265,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Edith Archibald",
+   "n13": 745,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "1992ko Neguko Olinpiar Jokoetako domina taula",
+   "n13": 419,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Ardi-jauzika (estrategia)",
+   "n13": 1093,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Madhuri Barthwal",
+   "n13": 243,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Ana Bella Estévez",
+   "n13": 524,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Shais Rishon",
+   "n13": 281,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Ángel Castro Maestro",
+   "n13": 367,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Kiptxak",
+   "n13": 555,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Francis Marion Beynon",
+   "n13": 774,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Eranskina:Gerra garaiko trabestismoa",
+   "n13": 1065,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Never Gonna Give You Up",
+   "n13": 929,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "1950ko Matematikarien Nazioarteko Biltzarra",
+   "n13": 751,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "María Fernanda Di Giacobbe",
+   "n13": 405,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Eiffel dorreko zientzialarien izenak",
+   "n13": 256,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Paola Nogales-Ascarrunz",
+   "n13": 197,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Groenlandiako krisia",
+   "n13": 553,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Marlene Wayar",
+   "n13": 297,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Rashida Tlaib",
+   "n13": 2103,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Christina Warinner",
+   "n13": 313,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Lydia Simoneschi",
+   "n13": 547,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "1976ko Neguko Olinpiar Jokoetako domina taula",
+   "n13": 492,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Gizakiaren 22. kromosoma",
+   "n13": 570,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Pelješac zubia",
+   "n13": 432,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Zohran Mamdani",
+   "n13": 942,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Magda Staudinger",
+   "n13": 779,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Melillako politika",
+   "n13": 1079,
+   "n13_encontrados": 6,
+   "fraccion": 0.0056,
+   "ejemplo": [
+    "ceuta melilla eta subiranotasun plazak espainiako lurralde nazionalaren parte direlako eta espainiarrek lurralde",
+    "esker juan jose imbroda berriro presidente izendatu zuten 2023ko uztailaren 7an hau da",
+    "imbroda berriro presidente izendatu zuten 2023ko uztailaren 7an hau da zure gobernu taldea"
+   ]
+  },
+  {
+   "title": "Ayanna Pressley",
+   "n13": 1831,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Margaret Drabble",
+   "n13": 543,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Soge Culebra",
+   "n13": 521,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Layli Long Soldier",
+   "n13": 493,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Stanley Mulaik",
+   "n13": 1003,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Christian Davies",
+   "n13": 1090,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Maieutika",
+   "n13": 1161,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Susana Higuchi",
+   "n13": 238,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Matrona (Antzinako Erroma)",
+   "n13": 729,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Pía León",
+   "n13": 261,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Aminata Soucko",
+   "n13": 727,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Roberto Sánchez Palomino",
+   "n13": 382,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Mokoš",
+   "n13": 1296,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "2026ko Munduko Futbol Txapelketako C taldea",
+   "n13": 240,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "2026ko Munduko Futbol Txapelketako G taldea",
+   "n13": 250,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Paolo Romeo",
+   "n13": 246,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Pizkundeko urregintza Euskal Herrian",
+   "n13": 842,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Bernadine Healy",
+   "n13": 1488,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Kutxa erregistratzaile",
+   "n13": 663,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Caroline Fourest",
+   "n13": 2975,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Britta Steffen",
+   "n13": 561,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  }
+ ]
+}

@@ -1,0 +1,1149 @@
+{
+ "cobertura": [
+  {
+   "origen": "HuggingFaceFW/finewiki:data/eswiki",
+   "lotes": 20,
+   "gb_comprimidos_leidos": 0.3,
+   "gb_comprimidos_total": 3.1,
+   "fraccion_leida": 0.097,
+   "documentos_leidos": 182000
+  },
+  {
+   "origen": "HuggingFaceFW/fineweb-2:data/spa_Latn/train",
+   "lotes": 111,
+   "gb_comprimidos_leidos": 0.3,
+   "gb_comprimidos_total": 602.9,
+   "fraccion_leida": 0.0,
+   "documentos_leidos": 221646
+  }
+ ],
+ "documentos": [
+  {
+   "title": "Partido Demócrata de California",
+   "n13": 2796,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Fundación Club Baloncesto Mallorca",
+   "n13": 308,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Arquidiócesis de Beroea",
+   "n13": 581,
+   "n13_encontrados": 2,
+   "fraccion": 0.0034,
+   "ejemplo": [
+    "elevó como muchas otras diócesis de la provincia al rango de sede arzobispal",
+    "la elevó como muchas otras diócesis de la provincia al rango de sede"
+   ]
+  },
+  {
+   "title": "Familia Ortiz de Ayala",
+   "n13": 1962,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Álvaro de Villegas",
+   "n13": 345,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Huracán Lowell",
+   "n13": 1077,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Tim Kalkhof",
+   "n13": 414,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Veronica Sawyer",
+   "n13": 726,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Ólgovich",
+   "n13": 383,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Tumba de los leopardos",
+   "n13": 366,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Campeonato Mundial Femenino de Futsal de 2023 (FIFUSA)",
+   "n13": 3325,
+   "n13_encontrados": 15,
+   "fraccion": 0.0045,
+   "ejemplo": [
+    "de la fase de grupos disputarán estos partidos de consolación para definir posiciones",
+    "e empatados p perdidos gf goles a favor gc goles en contra dif",
+    "eliminadas de la fase de grupos disputarán estos partidos de consolación para definir"
+   ]
+  },
+  {
+   "title": "Mac Finds His Pride",
+   "n13": 1310,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Operación Ladbroke",
+   "n13": 3593,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Torneos Apertura y Clausura (Bolivia)",
+   "n13": 340,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Observatorio Astronómico de la Universidad de Valencia",
+   "n13": 690,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Virginia Martínez (patóloga)",
+   "n13": 654,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Heart of the Beast",
+   "n13": 1008,
+   "n13_encontrados": 42,
+   "fraccion": 0.0417,
+   "ejemplo": [
+    "a a f mientras que en el sitio imdb los usuarios le asignaron",
+    "a en una escala de a a f mientras que en el sitio",
+    "a f mientras que en el sitio imdb los usuarios le asignaron una"
+   ]
+  },
+  {
+   "title": "In the Name of the Father (It: bienvenidos a Derry)",
+   "n13": 1282,
+   "n13_encontrados": 1,
+   "fraccion": 0.0008,
+   "ejemplo": [
+    "the a v club le dio al episodio una calificación de b y"
+   ]
+  },
+  {
+   "title": "Naranjo Agrio (Sagua de Tánamo)",
+   "n13": 475,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Henriette Antoinette Vincent",
+   "n13": 852,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Bartolomé Fiorini",
+   "n13": 1145,
+   "n13_encontrados": 5,
+   "fraccion": 0.0044,
+   "ejemplo": [
+    "en la facultad de ciencias jurídicas y sociales de la universidad nacional de",
+    "en la universidad de buenos aires y en la universidad nacional de la",
+    "facultad de ciencias jurídicas y sociales de la universidad nacional de la plata"
+   ]
+  },
+  {
+   "title": "Pogromo de 1919 en Buenos Aires",
+   "n13": 1288,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "169.º Centro de Instrucción (Ucrania)",
+   "n13": 1327,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Bloque Unicode",
+   "n13": 817,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Walter Thompson-Hernández",
+   "n13": 916,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Kayan (historieta)",
+   "n13": 890,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Barbara Hall",
+   "n13": 1076,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Maria Alcina",
+   "n13": 758,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Salinas de los Nueve Cerros",
+   "n13": 1008,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Puente Sheikh Jaber Al-Ahmad Al-Sabah",
+   "n13": 648,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Henry Clay Work",
+   "n13": 5690,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Not-Sew-Wicked Stepmom",
+   "n13": 465,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Eyedress",
+   "n13": 886,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Saleh al-Jafarawi",
+   "n13": 698,
+   "n13_encontrados": 13,
+   "fraccion": 0.0186,
+   "ejemplo": [
+    "a periodistas como terroristas sin mostrar pruebas es cada vez más adoptada tanto",
+    "cada vez más adoptada tanto por regímenes autoritarios como por países supuestamente democráticos",
+    "como terroristas sin mostrar pruebas es cada vez más adoptada tanto por regímenes"
+   ]
+  },
+  {
+   "title": "Segunda batalla de Tarain",
+   "n13": 1771,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Vilunya Diskin",
+   "n13": 897,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "The Great Swirling Apparatus of Our Planet's Function",
+   "n13": 1454,
+   "n13_encontrados": 5,
+   "fraccion": 0.0034,
+   "ejemplo": [
+    "de vulture le dio al episodio una calificación de 3 estrellas sobre 5",
+    "le dio al episodio una calificación de 3 estrellas sobre 5 y escribió",
+    "le dio al episodio una calificación de 4 estrellas sobre 5 y escribió"
+   ]
+  },
+  {
+   "title": "Andoni Aizpuru",
+   "n13": 431,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Parches de gorguera del ejército italiano",
+   "n13": 2770,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Batalla de Wörth",
+   "n13": 1973,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Feyiseitan Asagidigbi",
+   "n13": 353,
+   "n13_encontrados": 3,
+   "fraccion": 0.0085,
+   "ejemplo": [
+    "equipo actual es el manta fútbol club de la serie a de ecuador",
+    "su equipo actual es el manta fútbol club de la serie a de",
+    "y su equipo actual es el manta fútbol club de la serie a"
+   ]
+  },
+  {
+   "title": "Women's Army Corps",
+   "n13": 2979,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Alejandro Carrancio",
+   "n13": 344,
+   "n13_encontrados": 1,
+   "fraccion": 0.0029,
+   "ejemplo": [
+    "diputado nacional por la provincia de buenos aires en la lista de la"
+   ]
+  },
+  {
+   "title": "Irene Butter",
+   "n13": 1559,
+   "n13_encontrados": 1,
+   "fraccion": 0.0006,
+   "ejemplo": [
+    "de la administración de las naciones unidas para el auxilio y la rehabilitación"
+   ]
+  },
+  {
+   "title": "Conservatorio Superior de Música \"Bonifacio Gil\"",
+   "n13": 487,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Ferzol",
+   "n13": 1602,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Diego Montes",
+   "n13": 518,
+   "n13_encontrados": 5,
+   "fraccion": 0.0097,
+   "ejemplo": [
+    "formación musical las primeras noticias que se tienen de él son de su",
+    "las primeras noticias que se tienen de él son de su magisterio en",
+    "musical las primeras noticias que se tienen de él son de su magisterio"
+   ]
+  },
+  {
+   "title": "Muerte de Luo Shuaiyu",
+   "n13": 779,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Machy Madco",
+   "n13": 717,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Fina Strazza",
+   "n13": 319,
+   "n13_encontrados": 1,
+   "fraccion": 0.0031,
+   "ejemplo": [
+    "premio tony a la mejor actriz de reparto en una obra de teatro"
+   ]
+  },
+  {
+   "title": "George Nakashima",
+   "n13": 992,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Teresa Cristina (cantante)",
+   "n13": 662,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Negra Li",
+   "n13": 310,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Kimberly Prather",
+   "n13": 1392,
+   "n13_encontrados": 9,
+   "fraccion": 0.0065,
+   "ejemplo": [
+    "asociación estadounidense para el avance de la ciencia y la academia estadounidense de",
+    "avance de la ciencia y la academia estadounidense de las artes y las",
+    "de la ciencia y la academia estadounidense de las artes y las ciencias"
+   ]
+  },
+  {
+   "title": "Interestatal 35 (Minnesota)",
+   "n13": 2122,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Thomas Tull",
+   "n13": 641,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Lobos UAC (equipo de fútbol)",
+   "n13": 593,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "De nueve a seis",
+   "n13": 2289,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Pregón cubano",
+   "n13": 886,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Ian Lucas",
+   "n13": 588,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Kamila Beregszásziová",
+   "n13": 1225,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Monumentos de Nuydi",
+   "n13": 1256,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Princesa india",
+   "n13": 4110,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Anne Müller",
+   "n13": 507,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Alcides aurora",
+   "n13": 350,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Uptown Dubai",
+   "n13": 562,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Skeletons (película de 2027)",
+   "n13": 248,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Elecciones estatales de Baja California Sur de 2027",
+   "n13": 224,
+   "n13_encontrados": 30,
+   "fraccion": 0.1339,
+   "ejemplo": [
+    "ayuntamientos compuestos por un presidente municipal un síndico y sus regidores electos para",
+    "baja california sur titular del poder ejecutivo del estado electo para un periodo",
+    "california sur titular del poder ejecutivo del estado electo para un periodo de"
+   ]
+  },
+  {
+   "title": "Asesinatos de Suitland",
+   "n13": 2003,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Gran Parada Militar de Chile 2021",
+   "n13": 877,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Interestatal 44 (Texas)",
+   "n13": 484,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Mouse (película)",
+   "n13": 687,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Pascal Pictures",
+   "n13": 275,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Katunskaya",
+   "n13": 624,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "The Decision",
+   "n13": 1994,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "SolidSail",
+   "n13": 3051,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Jürgen Maehder",
+   "n13": 1392,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Sarah Nemtsov",
+   "n13": 1498,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Palacio de Niavaran",
+   "n13": 339,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Fuerza de corte (mecanizado)",
+   "n13": 1328,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "IPhone 17 Pro",
+   "n13": 1066,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Family Party: 30 Great Games Obstacle Arcade",
+   "n13": 567,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "José Masot",
+   "n13": 2643,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Ihor Hordiichuk",
+   "n13": 2100,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Elecciones a los cabildos insulares de Canarias de 1979",
+   "n13": 262,
+   "n13_encontrados": 56,
+   "fraccion": 0.2137,
+   "ejemplo": [
+    "a los cabildos insulares son convocadas por el gobierno de españa en el",
+    "cabildos insulares son convocadas por el gobierno de españa en el mismo real",
+    "ciudadanos de cada isla en urna distinta a la de las elecciones municipales"
+   ]
+  },
+  {
+   "title": "Casas de Pradas",
+   "n13": 1787,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "María Luisa Larraza",
+   "n13": 817,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Tauratos",
+   "n13": 692,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Teodoro de Thurn y Taxis",
+   "n13": 438,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Ben Curry",
+   "n13": 358,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Iglesia de San Eugenio y Santa Cecilia",
+   "n13": 989,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Josipina Turnograjska",
+   "n13": 518,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Colaboradores coreanos del Imperio japonés",
+   "n13": 1873,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Dark Machine",
+   "n13": 496,
+   "n13_encontrados": 9,
+   "fraccion": 0.0181,
+   "ejemplo": [
+    "américa del norte américa central américa del sur europa áfrica oceanía oriente medio",
+    "crunchyroll obtuvo la licencia de la serie en américa del norte américa central",
+    "de la serie en américa del norte américa central américa del sur europa"
+   ]
+  },
+  {
+   "title": "Crisis de rehenes en Hanói de 2017",
+   "n13": 1652,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "K'inich Tok K'ik'",
+   "n13": 676,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Henry William Beechey",
+   "n13": 583,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Sindicato de Periodistas de Madrid",
+   "n13": 555,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Abel de Jesús",
+   "n13": 426,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Mandy Mango",
+   "n13": 506,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Administración eclesiástica de Valença",
+   "n13": 1023,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Glía envolvente olfatoria",
+   "n13": 1821,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Cyrillus Kreek",
+   "n13": 519,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Operación Blackcock",
+   "n13": 958,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "María Goyáz",
+   "n13": 837,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Juego de redención",
+   "n13": 1078,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Mezquita de An-Nassir Muhammad",
+   "n13": 1343,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Bless",
+   "n13": 2880,
+   "n13_encontrados": 5,
+   "fraccion": 0.0017,
+   "ejemplo": [
+    "anunció una adaptación de la serie al anime la serie está producida por",
+    "crunchyroll obtuvo la licencia de la serie en todo el mundo excepto japón",
+    "la licencia de la serie en todo el mundo excepto japón y china"
+   ]
+  },
+  {
+   "title": "Maloi",
+   "n13": 680,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Club de Rugby Alcalá",
+   "n13": 554,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Segunda FEB 2026-27",
+   "n13": 302,
+   "n13_encontrados": 9,
+   "fraccion": 0.0298,
+   "ejemplo": [
+    "6 equipos los dos últimos de cada grupo y los dos perdedores de",
+    "a los cuartos de final de los playoffs de ascenso los equipos que",
+    "cada grupo y los dos perdedores de los dos playoffs de descenso que"
+   ]
+  },
+  {
+   "title": "Vladimiro Rivas Iturralde",
+   "n13": 1224,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Camino de los faros",
+   "n13": 1356,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "XII Cuerpo (Reino Unido)",
+   "n13": 754,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Ígor Volobúiev",
+   "n13": 279,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Grace Reiter",
+   "n13": 617,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Basílica de la Natividad de la Virgen María de Gietrzwałd",
+   "n13": 1795,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Bassam Tariq",
+   "n13": 809,
+   "n13_encontrados": 3,
+   "fraccion": 0.0037,
+   "ejemplo": [
+    "la película tuvo su estreno en el festival internacional de cine de toronto",
+    "su estreno en el festival internacional de cine de toronto en septiembre de",
+    "tuvo su estreno en el festival internacional de cine de toronto en septiembre"
+   ]
+  },
+  {
+   "title": "Facultad de Arquitectura de la Universidad de San Carlos de Guatemala",
+   "n13": 908,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Carles Padilla Carmona",
+   "n13": 659,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Rondallas",
+   "n13": 377,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Estereotipo positivo",
+   "n13": 2322,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "War Machine (película de 2026)",
+   "n13": 1289,
+   "n13_encontrados": 2,
+   "fraccion": 0.0016,
+   "ejemplo": [
+    "metacritic que utiliza un promedio ponderado le asignó a la película una puntuación",
+    "que utiliza un promedio ponderado le asignó a la película una puntuación de"
+   ]
+  },
+  {
+   "title": "Liliana Mahn",
+   "n13": 497,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Macrourinae",
+   "n13": 1029,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Genocidios otomanos tardíos",
+   "n13": 781,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Novena Fuerza Aérea",
+   "n13": 277,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Contaminación por mercurio en Eyiyoquibo",
+   "n13": 1017,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "51.ª Brigada Mecanizada Independiente de Ucrania",
+   "n13": 2185,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Predrag B. Slijepčević",
+   "n13": 783,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Liu Zaifu",
+   "n13": 848,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "José Caetano de Faria",
+   "n13": 759,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Paula Cury Melo",
+   "n13": 560,
+   "n13_encontrados": 3,
+   "fraccion": 0.0054,
+   "ejemplo": [
+    "en la escuela internacional de cine y televisión de san antonio de los",
+    "escuela internacional de cine y televisión de san antonio de los baños cuba",
+    "la escuela internacional de cine y televisión de san antonio de los baños"
+   ]
+  },
+  {
+   "title": "Cera de lignito",
+   "n13": 521,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Cayo Bariay",
+   "n13": 644,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Léa Mendonça",
+   "n13": 375,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Ryōkichi Minobe",
+   "n13": 1378,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Club Polideportivo Mijas-Las Lagunas",
+   "n13": 310,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Jorge Tibiriçá Piratininga",
+   "n13": 853,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Referéndum constitucional de Haití de 2027",
+   "n13": 836,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Francesco Marchetti Selvaggiani",
+   "n13": 549,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Hughes XV-9",
+   "n13": 400,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Universidad Helénica Mediterránea",
+   "n13": 284,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Rodolfo S. Roccatagliata",
+   "n13": 658,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Boletus auripes",
+   "n13": 1239,
+   "n13_encontrados": 2,
+   "fraccion": 0.0016,
+   "ejemplo": [
+    "basidios células portadoras de esporas tienen forma de garrote cuatro esporas y miden",
+    "los basidios células portadoras de esporas tienen forma de garrote cuatro esporas y"
+   ]
+  },
+  {
+   "title": "José Varela y Ulloa",
+   "n13": 466,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Kaeya",
+   "n13": 818,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Ley de Estadidad de Alaska",
+   "n13": 868,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Yurii Ihnat",
+   "n13": 504,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  },
+  {
+   "title": "Edificio del ayuntamiento de Villeneuve-sur-Lot",
+   "n13": 450,
+   "n13_encontrados": 0,
+   "fraccion": 0.0,
+   "ejemplo": []
+  }
+ ]
+}
