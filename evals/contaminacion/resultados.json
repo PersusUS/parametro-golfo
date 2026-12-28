@@ -1,0 +1,593 @@
+{
+ "benchmarks_vs_corpus_golfo": {
+  "cobertura": [
+   {
+    "origen": "rubenfb23/parametro-golfo-train@afaac338583a34e7437504a26f2bfb12f7424285:data/train-00000-of-00004.parquet:tokens:tokenizer/spanislm-16k-baseline/tokenizer.json",
+    "lotes": 5,
+    "gb_comprimidos_leidos": 0.83,
+    "gb_comprimidos_total": 0.83,
+    "fraccion_leida": 1.0,
+    "documentos_leidos": 500000
+   },
+   {
+    "origen": "rubenfb23/parametro-golfo-train@afaac338583a34e7437504a26f2bfb12f7424285:data/train-00001-of-00004.parquet:tokens:tokenizer/spanislm-16k-baseline/tokenizer.json",
+    "lotes": 5,
+    "gb_comprimidos_leidos": 0.83,
+    "gb_comprimidos_total": 0.83,
+    "fraccion_leida": 1.0,
+    "documentos_leidos": 500000
+   },
+   {
+    "origen": "rubenfb23/parametro-golfo-train@afaac338583a34e7437504a26f2bfb12f7424285:data/train-00002-of-00004.parquet:tokens:tokenizer/spanislm-16k-baseline/tokenizer.json",
+    "lotes": 5,
+    "gb_comprimidos_leidos": 0.83,
+    "gb_comprimidos_total": 0.83,
+    "fraccion_leida": 1.0,
+    "documentos_leidos": 500000
+   },
+   {
+    "origen": "rubenfb23/parametro-golfo-train@afaac338583a34e7437504a26f2bfb12f7424285:data/train-00003-of-00004.parquet:tokens:tokenizer/spanislm-16k-baseline/tokenizer.json",
+    "lotes": 5,
+    "gb_comprimidos_leidos": 0.83,
+    "gb_comprimidos_total": 0.83,
+    "fraccion_leida": 1.0,
+    "documentos_leidos": 500000
+   }
+  ],
+  "documentos_cruzados": 54753,
+  "documentos_con_coincidencias": [
+   {
+    "title": "es/xnli/test/1026",
+    "n13": 18,
+    "n13_encontrados": 1,
+    "fraccion": 0.0556,
+    "ejemplo": [
+     "y dedicada a la proposición de que todos los hombres son creados iguales"
+    ]
+   },
+   {
+    "title": "es/xnli/test/1027",
+    "n13": 16,
+    "n13_encontrados": 1,
+    "fraccion": 0.0625,
+    "ejemplo": [
+     "y dedicada a la proposición de que todos los hombres son creados iguales"
+    ]
+   },
+   {
+    "title": "es/xnli/test/1028",
+    "n13": 23,
+    "n13_encontrados": 1,
+    "fraccion": 0.0435,
+    "ejemplo": [
+     "y dedicada a la proposición de que todos los hombres son creados iguales"
+    ]
+   },
+   {
+    "title": "es/xnli/test/3216",
+    "n13": 34,
+    "n13_encontrados": 2,
+    "fraccion": 0.0588,
+    "ejemplo": [
+     "administración de seguridad en el transporte tsa por sus siglas en inglés están",
+     "la administración de seguridad en el transporte tsa por sus siglas en inglés"
+    ]
+   },
+   {
+    "title": "es/xnli/test/3217",
+    "n13": 27,
+    "n13_encontrados": 2,
+    "fraccion": 0.0741,
+    "ejemplo": [
+     "administración de seguridad en el transporte tsa por sus siglas en inglés están",
+     "la administración de seguridad en el transporte tsa por sus siglas en inglés"
+    ]
+   },
+   {
+    "title": "es/xnli/test/3218",
+    "n13": 33,
+    "n13_encontrados": 2,
+    "fraccion": 0.0606,
+    "ejemplo": [
+     "administración de seguridad en el transporte tsa por sus siglas en inglés están",
+     "la administración de seguridad en el transporte tsa por sus siglas en inglés"
+    ]
+   },
+   {
+    "title": "es/paws/test/84",
+    "n13": 42,
+    "n13_encontrados": 3,
+    "fraccion": 0.0714,
+    "ejemplo": [
+     "que se utiliza en algunos idiomas hablados el símbolo en el alfabeto fonético",
+     "se utiliza en algunos idiomas hablados el símbolo en el alfabeto fonético internacional",
+     "utiliza en algunos idiomas hablados el símbolo en el alfabeto fonético internacional que"
+    ]
+   },
+   {
+    "title": "es/paws/test/110",
+    "n13": 27,
+    "n13_encontrados": 2,
+    "fraccion": 0.0741,
+    "ejemplo": [
+     "es una especie de caracol de mar un molusco gasterópodo marino de la",
+     "una especie de caracol de mar un molusco gasterópodo marino de la familia"
+    ]
+   },
+   {
+    "title": "es/paws/test/121",
+    "n13": 29,
+    "n13_encontrados": 1,
+    "fraccion": 0.0345,
+    "ejemplo": [
+     "es una especie de caracol marino un molusco gasterópodo marino de la familia"
+    ]
+   },
+   {
+    "title": "es/paws/test/133",
+    "n13": 48,
+    "n13_encontrados": 1,
+    "fraccion": 0.0208,
+    "ejemplo": [
+     "de los puntos de fusión y ebullición de los metales alcalinos indica que"
+    ]
+   },
+   {
+    "title": "es/paws/test/154",
+    "n13": 25,
+    "n13_encontrados": 4,
+    "fraccion": 0.16,
+    "ejemplo": [
+     "del anatomista anders retzius y nieto del naturalista y químico anders jahan retzius",
+     "en estocolmo hijo del anatomista anders retzius y nieto del naturalista y químico",
+     "estocolmo hijo del anatomista anders retzius y nieto del naturalista y químico anders"
+    ]
+   },
+   {
+    "title": "es/paws/test/566",
+    "n13": 28,
+    "n13_encontrados": 3,
+    "fraccion": 0.1071,
+    "ejemplo": [
+     "es una especie de caracol de mar un molusco gasterópodo marino de la",
+     "una especie de caracol de mar un molusco gasterópodo marino de la familia",
+     "una especie de caracol de mar un molusco gastrópodo marino de la familia"
+    ]
+   },
+   {
+    "title": "es/paws/test/1285",
+    "n13": 41,
+    "n13_encontrados": 11,
+    "fraccion": 0.2683,
+    "ejemplo": [
+     "algunas lenguas habladas el símbolo en el alfabeto fonético internacional que representa este",
+     "algunos idiomas hablados el símbolo en el alfabeto fonético internacional que representa este",
+     "en algunas lenguas habladas el símbolo en el alfabeto fonético internacional que representa"
+    ]
+   },
+   {
+    "title": "es/paws/test/1338",
+    "n13": 26,
+    "n13_encontrados": 7,
+    "fraccion": 0.2692,
+    "ejemplo": [
+     "1994 se publicó en su honor el volumen aspects of religion editado por",
+     "en 1994 se publicó en su honor el volumen aspects of religion editado",
+     "en su honor el volumen aspects of religion editado por peter masefield y"
+    ]
+   },
+   {
+    "title": "es/paws/test/1603",
+    "n13": 41,
+    "n13_encontrados": 6,
+    "fraccion": 0.1463,
+    "ejemplo": [
+     "algunos idiomas hablados el símbolo en el alfabeto fonético internacional que representa este",
+     "en algunos idiomas hablados el símbolo en el alfabeto fonético internacional que representa",
+     "idiomas hablados el símbolo en el alfabeto fonético internacional que representa este sonido"
+    ]
+   },
+   {
+    "title": "es/paws/test/1665",
+    "n13": 25,
+    "n13_encontrados": 4,
+    "fraccion": 0.16,
+    "ejemplo": [
+     "del anatomista anders retzius y nieto del naturalista y químico anders jahan retzius",
+     "en estocolmo hijo del anatomista anders retzius y nieto del naturalista y químico",
+     "estocolmo hijo del anatomista anders retzius y nieto del naturalista y químico anders"
+    ]
+   },
+   {
+    "title": "es/paws/test/1711",
+    "n13": 23,
+    "n13_encontrados": 4,
+    "fraccion": 0.1739,
+    "ejemplo": [
+     "del anatomista anders retzius y nieto del naturalista y químico anders jahan retzius",
+     "en estocolmo hijo del anatomista anders retzius y nieto del naturalista y químico",
+     "estocolmo hijo del anatomista anders retzius y nieto del naturalista y químico anders"
+    ]
+   },
+   {
+    "title": "es/paws/test/1851",
+    "n13": 41,
+    "n13_encontrados": 1,
+    "fraccion": 0.0244,
+    "ejemplo": [
+     "en algunas lenguas habladas el símbolo en el alfabeto fonético internacional que representa"
+    ]
+   },
+   {
+    "title": "es/paws/test/1904",
+    "n13": 33,
+    "n13_encontrados": 6,
+    "fraccion": 0.1818,
+    "ejemplo": [
+     "cardenal david beaton era lord canciller de escocia arzobispo de st andrews y",
+     "de su muerte el cardenal david beaton era lord canciller de escocia arzobispo",
+     "el cardenal david beaton era lord canciller de escocia arzobispo de st andrews"
+    ]
+   },
+   {
+    "title": "es/paws/validation/23",
+    "n13": 27,
+    "n13_encontrados": 1,
+    "fraccion": 0.037,
+    "ejemplo": [
+     "es una especie de caracol marino un molusco gasterópodo marino de la familia"
+    ]
+   },
+   {
+    "title": "es/paws/validation/89",
+    "n13": 43,
+    "n13_encontrados": 3,
+    "fraccion": 0.0698,
+    "ejemplo": [
+     "en algunas lenguas habladas el símbolo en el alfabeto fonético internacional que representa",
+     "idiomas orales el símbolo en el alfabeto fonético internacional que representa este sonido",
+     "orales el símbolo en el alfabeto fonético internacional que representa este sonido es"
+    ]
+   },
+   {
+    "title": "es/paws/validation/156",
+    "n13": 40,
+    "n13_encontrados": 5,
+    "fraccion": 0.125,
+    "ejemplo": [
+     "algunas lenguas habladas el símbolo en el alfabeto fonético internacional que representa este",
+     "en algunas lenguas habladas el símbolo en el alfabeto fonético internacional que representa",
+     "habladas el símbolo en el alfabeto fonético internacional que representa este sonido es"
+    ]
+   },
+   {
+    "title": "es/paws/validation/348",
+    "n13": 24,
+    "n13_encontrados": 4,
+    "fraccion": 0.1667,
+    "ejemplo": [
+     "del anatomista anders retzius y nieto del naturalista y químico anders jahan retzius",
+     "en estocolmo hijo del anatomista anders retzius y nieto del naturalista y químico",
+     "estocolmo hijo del anatomista anders retzius y nieto del naturalista y químico anders"
+    ]
+   },
+   {
+    "title": "es/paws/validation/368",
+    "n13": 32,
+    "n13_encontrados": 3,
+    "fraccion": 0.0938,
+    "ejemplo": [
+     "kapp y mca fueron las etiquetas con las que cher tuvo más éxito",
+     "mca fueron las etiquetas con las que cher tuvo más éxito en los",
+     "y mca fueron las etiquetas con las que cher tuvo más éxito en"
+    ]
+   },
+   {
+    "title": "es/paws/validation/485",
+    "n13": 30,
+    "n13_encontrados": 2,
+    "fraccion": 0.0667,
+    "ejemplo": [
+     "mca fueron las etiquetas con las que cher tuvo más éxito en los",
+     "y mca fueron las etiquetas con las que cher tuvo más éxito en"
+    ]
+   },
+   {
+    "title": "es/paws/validation/589",
+    "n13": 30,
+    "n13_encontrados": 3,
+    "fraccion": 0.1,
+    "ejemplo": [
+     "kapp y mca fueron las etiquetas con las que cher tuvo más éxito",
+     "mca fueron las etiquetas con las que cher tuvo más éxito en los",
+     "y mca fueron las etiquetas con las que cher tuvo más éxito en"
+    ]
+   },
+   {
+    "title": "es/paws/validation/914",
+    "n13": 41,
+    "n13_encontrados": 5,
+    "fraccion": 0.122,
+    "ejemplo": [
+     "algunas lenguas habladas el símbolo en el alfabeto fonético internacional que representa este",
+     "en algunas lenguas habladas el símbolo en el alfabeto fonético internacional que representa",
+     "habladas el símbolo en el alfabeto fonético internacional que representa este sonido es"
+    ]
+   },
+   {
+    "title": "es/paws/validation/961",
+    "n13": 26,
+    "n13_encontrados": 2,
+    "fraccion": 0.0769,
+    "ejemplo": [
+     "del anatomista anders retzius y nieto del naturalista y químico anders jahan retzius",
+     "hijo del anatomista anders retzius y nieto del naturalista y químico anders jahan"
+    ]
+   },
+   {
+    "title": "es/paws/validation/1131",
+    "n13": 42,
+    "n13_encontrados": 2,
+    "fraccion": 0.0476,
+    "ejemplo": [
+     "algunas lenguas habladas el símbolo en el alfabeto fonético internacional que representa este",
+     "en algunas lenguas habladas el símbolo en el alfabeto fonético internacional que representa"
+    ]
+   },
+   {
+    "title": "es/paws/validation/1184",
+    "n13": 27,
+    "n13_encontrados": 2,
+    "fraccion": 0.0741,
+    "ejemplo": [
+     "es una especie de caracol de mar un molusco gasterópodo marino de la",
+     "una especie de caracol de mar un molusco gasterópodo marino de la familia"
+    ]
+   },
+   {
+    "title": "es/paws/validation/1304",
+    "n13": 25,
+    "n13_encontrados": 2,
+    "fraccion": 0.08,
+    "ejemplo": [
+     "del anatomista anders retzius y nieto del naturalista y químico anders jahan retzius",
+     "hijo del anatomista anders retzius y nieto del naturalista y químico anders jahan"
+    ]
+   },
+   {
+    "title": "es/paws/validation/1355",
+    "n13": 11,
+    "n13_encontrados": 2,
+    "fraccion": 0.1818,
+    "ejemplo": [
+     "es una especie de caracol de mar un molusco gasterópodo marino de la",
+     "una especie de caracol de mar un molusco gasterópodo marino de la familia"
+    ]
+   },
+   {
+    "title": "es/paws/validation/1501",
+    "n13": 42,
+    "n13_encontrados": 7,
+    "fraccion": 0.1667,
+    "ejemplo": [
+     "del censo de los estados unidos la localidad tiene un área total de",
+     "la oficina del censo de los estados unidos la ciudad tiene un área",
+     "la oficina del censo de los estados unidos la localidad tiene un área"
+    ]
+   },
+   {
+    "title": "es/belebele/test/298",
+    "n13": 120,
+    "n13_encontrados": 1,
+    "fraccion": 0.0083,
+    "ejemplo": [
+     "la real sociedad para la prevención de la crueldad contra los animales rspca"
+    ]
+   },
+   {
+    "title": "es/belebele/test/299",
+    "n13": 130,
+    "n13_encontrados": 1,
+    "fraccion": 0.0077,
+    "ejemplo": [
+     "la real sociedad para la prevención de la crueldad contra los animales rspca"
+    ]
+   },
+   {
+    "title": "es/belebele/test/461",
+    "n13": 96,
+    "n13_encontrados": 1,
+    "fraccion": 0.0104,
+    "ejemplo": [
+     "en la universidad de nueva york y en la escuela de leyes de"
+    ]
+   },
+   {
+    "title": "es/belebele/test/462",
+    "n13": 103,
+    "n13_encontrados": 1,
+    "fraccion": 0.0097,
+    "ejemplo": [
+     "en la universidad de nueva york y en la escuela de leyes de"
+    ]
+   },
+   {
+    "title": "es/belebele/test/681",
+    "n13": 116,
+    "n13_encontrados": 1,
+    "fraccion": 0.0086,
+    "ejemplo": [
+     "forman parte de la lista del patrimonio de la humanidad de la unesco"
+    ]
+   },
+   {
+    "title": "es/belebele/test/682",
+    "n13": 102,
+    "n13_encontrados": 1,
+    "fraccion": 0.0098,
+    "ejemplo": [
+     "forman parte de la lista del patrimonio de la humanidad de la unesco"
+    ]
+   },
+   {
+    "title": "ca/paws/test-00000-of-00001.parquet/1920",
+    "n13": 43,
+    "n13_encontrados": 3,
+    "fraccion": 0.0698,
+    "ejemplo": [
+     "l oficina del cens dels estats units la ciutat té una superfície total",
+     "oficina del cens dels estats units la ciutat té una superfície total de",
+     "segons l oficina del cens dels estats units la ciutat té una superfície"
+    ]
+   },
+   {
+    "title": "ca/paws/validation-00000-of-00001.parquet/1501",
+    "n13": 43,
+    "n13_encontrados": 3,
+    "fraccion": 0.0698,
+    "ejemplo": [
+     "l oficina del cens dels estats units la ciutat té una superfície total",
+     "oficina del cens dels estats units la ciutat té una superfície total de",
+     "segons l oficina del cens dels estats units la ciutat té una superfície"
+    ]
+   },
+   {
+    "title": "ca/belebele/test/782",
+    "n13": 107,
+    "n13_encontrados": 2,
+    "fraccion": 0.0187,
+    "ejemplo": [
+     "la nit polar en què el sol no arriba a sortir per l",
+     "nit polar en què el sol no arriba a sortir per l horitzó"
+    ]
+   },
+   {
+    "title": "gl/paws/paws_gl_test.tsv/1961",
+    "n13": 31,
+    "n13_encontrados": 1,
+    "fraccion": 0.0323,
+    "ejemplo": [
+     "oficina do censo dos estados unidos a cidade ten unha superficie total de"
+    ]
+   }
+  ]
+ },
+ "examen_v1_2_vs_corpus_golfo": {
+  "cobertura": [
+   {
+    "origen": "rubenfb23/parametro-golfo-train@afaac338583a34e7437504a26f2bfb12f7424285:data/train-00000-of-00004.parquet:tokens:tokenizer/spanislm-16k-baseline/tokenizer.json",
+    "lotes": 5,
+    "gb_comprimidos_leidos": 0.83,
+    "gb_comprimidos_total": 0.83,
+    "fraccion_leida": 1.0,
+    "documentos_leidos": 500000
+   },
+   {
+    "origen": "rubenfb23/parametro-golfo-train@afaac338583a34e7437504a26f2bfb12f7424285:data/train-00001-of-00004.parquet:tokens:tokenizer/spanislm-16k-baseline/tokenizer.json",
+    "lotes": 5,
+    "gb_comprimidos_leidos": 0.83,
+    "gb_comprimidos_total": 0.83,
+    "fraccion_leida": 1.0,
+    "documentos_leidos": 500000
+   },
+   {
+    "origen": "rubenfb23/parametro-golfo-train@afaac338583a34e7437504a26f2bfb12f7424285:data/train-00002-of-00004.parquet:tokens:tokenizer/spanislm-16k-baseline/tokenizer.json",
+    "lotes": 5,
+    "gb_comprimidos_leidos": 0.83,
+    "gb_comprimidos_total": 0.83,
+    "fraccion_leida": 1.0,
+    "documentos_leidos": 500000
+   },
+   {
+    "origen": "rubenfb23/parametro-golfo-train@afaac338583a34e7437504a26f2bfb12f7424285:data/train-00003-of-00004.parquet:tokens:tokenizer/spanislm-16k-baseline/tokenizer.json",
+    "lotes": 5,
+    "gb_comprimidos_leidos": 0.83,
+    "gb_comprimidos_total": 0.83,
+    "fraccion_leida": 1.0,
+    "documentos_leidos": 500000
+   }
+  ],
+  "documentos_cruzados": 600,
+  "documentos_con_coincidencias": []
+ },
+ "benchmarks_es_vs_mid_training": {
+  "cobertura": [
+   {
+    "origen": "openeurollm/EuroMultiSynth-Instruct:data/es:messages",
+    "lotes": 1,
+    "gb_comprimidos_leidos": 0.11,
+    "gb_comprimidos_total": 0.11,
+    "fraccion_leida": 1.0,
+    "documentos_leidos": 99709
+   },
+   {
+    "origen": "OVHaiLLM/Math-Enrich-Multilingual:enrich/es:rewritten_problem+rewritten_solution",
+    "lotes": 8,
+    "gb_comprimidos_leidos": 0.21,
+    "gb_comprimidos_total": 0.21,
+    "fraccion_leida": 1.0,
+    "documentos_leidos": 752687
+   },
+   {
+    "origen": "HuggingFaceTB/stackexchange_2025_md:es.stackoverflow.com:ThreadText",
+    "lotes": 20,
+    "gb_comprimidos_leidos": 0.36,
+    "gb_comprimidos_total": 0.36,
+    "fraccion_leida": 1.0,
+    "documentos_leidos": 183775
+   }
+  ],
+  "documentos_cruzados": 15762,
+  "documentos_con_coincidencias": []
+ },
+ "benchmarks_ca_vs_mid_training": {
+  "cobertura": [
+   {
+    "origen": "openeurollm/EuroMultiSynth-Instruct:data/ca:messages",
+    "lotes": 1,
+    "gb_comprimidos_leidos": 0.17,
+    "gb_comprimidos_total": 0.17,
+    "fraccion_leida": 1.0,
+    "documentos_leidos": 166246
+   },
+   {
+    "origen": "OVHaiLLM/Math-Enrich-Multilingual:enrich/ca:rewritten_problem+rewritten_solution",
+    "lotes": 7,
+    "gb_comprimidos_leidos": 0.19,
+    "gb_comprimidos_total": 0.19,
+    "fraccion_leida": 1.0,
+    "documentos_leidos": 691178
+   }
+  ],
+  "documentos_cruzados": 15511,
+  "documentos_con_coincidencias": []
+ },
+ "benchmarks_gl_vs_mid_training": {
+  "cobertura": [
+   {
+    "origen": "openeurollm/EuroMultiSynth-Instruct:data/gl:messages",
+    "lotes": 1,
+    "gb_comprimidos_leidos": 0.2,
+    "gb_comprimidos_total": 0.2,
+    "fraccion_leida": 1.0,
+    "documentos_leidos": 193629
+   }
+  ],
+  "documentos_cruzados": 10716,
+  "documentos_con_coincidencias": []
+ },
+ "benchmarks_eu_vs_mid_training": {
+  "cobertura": [
+   {
+    "origen": "openeurollm/EuroMultiSynth-Instruct:data/eu:messages",
+    "lotes": 1,
+    "gb_comprimidos_leidos": 0.05,
+    "gb_comprimidos_total": 0.05,
+    "fraccion_leida": 1.0,
+    "documentos_leidos": 50716
+   }
+  ],
+  "documentos_cruzados": 12764,
+  "documentos_con_coincidencias": []
+ }
+}
