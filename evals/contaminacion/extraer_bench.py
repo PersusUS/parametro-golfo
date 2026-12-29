@@ -17,25 +17,25 @@ import sys
 import pyarrow.parquet as pq
 from huggingface_hub import HfFileSystem
 
-# (tarea, repo, config de la conversión a parquet) o (tarea, repo, [archivos del repo]).
+# (tarea, repo@revisión de la conversión a parquet, config) o (tarea, repo@revisión, [archivos del repo]).
 TAREAS = {
-    "es": [("copa", "BSC-LT/COPA-es", "default"), ("xstorycloze", "juletxara/xstory_cloze", ["spring2016.val.es.tsv.split_20_80_eval.tsv"]),
-           ("openbookqa", "BSC-LT/openbookqa-es", "default"), ("xnli", "facebook/xnli", "es"),
-           ("paws", "google-research-datasets/paws-x", "es"), ("belebele", "facebook/belebele", "spa_Latn"),
-           ("mgsm", "juletxara/mgsm", "es")],
-    "ca": [("copa", "projecte-aina/COPA-ca", "default"), ("xstorycloze", "projecte-aina/xstorycloze_ca", "ca"),
-           ("openbookqa", "projecte-aina/openbookqa_ca", ["openbookqa_ca/test-00000-of-00001.parquet", "openbookqa_ca/validation-00000-of-00001.parquet"]),
-           ("xnli", "projecte-aina/xnli-ca", ["data/test-00000-of-00001.parquet", "data/validation-00000-of-00001.parquet"]),
-           ("paws", "projecte-aina/PAWS-ca", ["data/test-00000-of-00001.parquet", "data/validation-00000-of-00001.parquet"]),
-           ("belebele", "facebook/belebele", "cat_Latn")],
-    "gl": [("xstorycloze", "proxectonos/xstorycloze_gl", ["XStoryCloze_test_gl.tsv"]),
-           ("openbookqa", "proxectonos/openbookqa_gl", ["openbookQA_dev.jsonl", "openbookQA_test.jsonl"]),
-           ("xnli", "proxectonos/xnli_gl", ["xnli.test.gl.tsv"]), ("paws", "proxectonos/PAWS-gl", ["paws_gl_test.tsv"]),
-           ("belebele", "proxectonos/belebele_gl", ["belebele_glg_Latn.jsonl"]), ("mgsm", "proxectonos/mgsm_gl", ["mgsm_gl_test.tsv"])],
-    "eu": [("xcopa", "HiTZ/XCOPA-eu", ["xcopa_test.jsonl", "xcopa_validation.jsonl"]),
-           ("xstorycloze", "juletxara/xstory_cloze", ["spring2016.val.eu.tsv.split_20_80_eval.tsv"]),
-           ("xnli", "HiTZ/xnli-eu", ["xnli.dev.eu.tsv", "xnli.test.eu.tsv"]), ("paws", "HiTZ/PAWS-eu", ["paws-x.eu.test.jsonl"]),
-           ("belebele", "facebook/belebele", "eus_Latn"), ("mgsm", "HiTZ/MGSM-eu", ["mgsm_test.jsonl"])],
+    "es": [("copa", "BSC-LT/COPA-es@759ece3c6180ac1a6d0b2eb7a4295c152f832e06", "default"), ("xstorycloze", "juletxara/xstory_cloze@c4c2d88a1ec8b37fe22166d2a610f272726724b6", ["spring2016.val.es.tsv.split_20_80_eval.tsv"]),
+           ("openbookqa", "BSC-LT/openbookqa-es@19634070bb70ef228eab74dd2f34d8daaf371379", "default"), ("xnli", "facebook/xnli@698f8e6ef634f838d19dcf896958caa5d727dc79", "es"),
+           ("paws", "google-research-datasets/paws-x@150b720e866ad86d97cc3c2e708fff8231120b2a", "es"), ("belebele", "facebook/belebele@e11e560975a6f5636448dbc0a0408d0e2c7ef0ac", "spa_Latn"),
+           ("mgsm", "juletxara/mgsm@43108558a22f62db6444fb6b2f0aaf11f802191d", "es")],
+    "ca": [("copa", "projecte-aina/COPA-ca@5a8dfaef7212ccf42c67a7ca94b4d552d371d507", "default"), ("xstorycloze", "projecte-aina/xstorycloze_ca@ae6901b9c1e5f85519a7f424de12416a312b6749", "ca"),
+           ("openbookqa", "projecte-aina/openbookqa_ca@f3adee6b6a6e3581a9a1ad52302638136e2300cf", ["openbookqa_ca/test-00000-of-00001.parquet", "openbookqa_ca/validation-00000-of-00001.parquet"]),
+           ("xnli", "projecte-aina/xnli-ca@f6f786fe3266860ee7a9c9abac86067b3f4a27a4", ["data/test-00000-of-00001.parquet", "data/validation-00000-of-00001.parquet"]),
+           ("paws", "projecte-aina/PAWS-ca@4b5077ecb12717dcddb3f3476b3215af9dadd6e0", ["data/test-00000-of-00001.parquet", "data/validation-00000-of-00001.parquet"]),
+           ("belebele", "facebook/belebele@e11e560975a6f5636448dbc0a0408d0e2c7ef0ac", "cat_Latn")],
+    "gl": [("xstorycloze", "proxectonos/xstorycloze_gl@2105c4dcfc416865936582b122b84c58e143beb0", ["XStoryCloze_test_gl.tsv"]),
+           ("openbookqa", "proxectonos/openbookqa_gl@80a2c313434a8bbdb9c0538b068ac4da321a0dd6", ["openbookQA_dev.jsonl", "openbookQA_test.jsonl"]),
+           ("xnli", "proxectonos/xnli_gl@de2c2759dad54ed11ebfbcaee13edbd19d3af121", ["xnli.test.gl.tsv"]), ("paws", "proxectonos/PAWS-gl@9e9e8cc223458f88c2d65da6af39414779ebd8a7", ["paws_gl_test.tsv"]),
+           ("belebele", "proxectonos/belebele_gl@c36782bed30548e6e16924a417b6778aeb476753", ["belebele_glg_Latn.jsonl"]), ("mgsm", "proxectonos/mgsm_gl@2c7db6945e2540a4f1a8c8a3291789bc29f3d97c", ["mgsm_gl_test.tsv"])],
+    "eu": [("xcopa", "HiTZ/XCOPA-eu@053b5d4a71b99d29530fe3b32b35e48f60d418de", ["xcopa_test.jsonl", "xcopa_validation.jsonl"]),
+           ("xstorycloze", "juletxara/xstory_cloze@c4c2d88a1ec8b37fe22166d2a610f272726724b6", ["spring2016.val.eu.tsv.split_20_80_eval.tsv"]),
+           ("xnli", "HiTZ/xnli-eu@03ecd258226287441042eed753879e101ed68909", ["xnli.dev.eu.tsv", "xnli.test.eu.tsv"]), ("paws", "HiTZ/PAWS-eu@cc64e8360bc4cc8ca5918f076f61b17880f40b55", ["paws-x.eu.test.jsonl"]),
+           ("belebele", "facebook/belebele@e11e560975a6f5636448dbc0a0408d0e2c7ef0ac", "eus_Latn"), ("mgsm", "HiTZ/MGSM-eu@9da245b1c96ccee5c881533f242b687805daf1de", ["mgsm_test.jsonl"])],
 }
 
 
@@ -66,7 +66,7 @@ def main():
             if isinstance(fuente, list):
                 rutas = [f"datasets/{repo}/{a}" for a in fuente]
             else:
-                rutas = [r for r in sorted(fs.glob(f"datasets/{repo}@refs%2Fconvert%2Fparquet/{fuente}/*/*.parquet"))
+                rutas = [r for r in sorted(fs.glob(f"datasets/{repo}/{fuente}/*/*.parquet"))
                          if r.split("/")[-2] != "train"]
             if not rutas:
                 raise SystemExit(f"{repo} ({fuente}): no hay archivos")

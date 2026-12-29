@@ -20,11 +20,23 @@ C=rubenfb23/parametro-golfo-train@afaac338583a34e7437504a26f2bfb12f7424285:data
 T=tokens:tokenizer/spanislm-16k-baseline/tokenizer.json
 uv run evals/contaminacion/descontaminar.py bench_todo.jsonl benchmarks_corpus.json 0 $C:$T
 uv run evals/contaminacion/descontaminar.py examen.jsonl examen_corpus.json 0 $C:$T
+
+E=openeurollm/EuroMultiSynth-Instruct@dc644a8b901567b2d46ad4b4ccf557afdedaf4a0
+M=OVHaiLLM/Math-Enrich-Multilingual@58dadf45ba83fe74931d8dd87b7cbcd867597b0a
+S=HuggingFaceTB/stackexchange_2025_md@fe382c48856f4eae5d8402cd4aa9be55ee1e1ee0
+uv run evals/contaminacion/descontaminar.py bench_es.jsonl mid_es.json 0 $E:data/es:messages \
+  $M:enrich/es:rewritten_problem+rewritten_solution $S:es.stackoverflow.com:ThreadText
+uv run evals/contaminacion/descontaminar.py bench_ca.jsonl mid_ca.json 0 $E:data/ca:messages \
+  $M:enrich/ca:rewritten_problem+rewritten_solution
+uv run evals/contaminacion/descontaminar.py bench_gl.jsonl mid_gl.json 0 $E:data/gl:messages
+uv run evals/contaminacion/descontaminar.py bench_eu.jsonl mid_eu.json 0 $E:data/eu:messages
 ```
+
+Las revisiones de las tareas están en `extraer_bench.py`.
 
 ## Resultados
 
-En `resultados.json` están la cobertura de cada cruce y solo los documentos con alguna coincidencia. Todos los orígenes se leyeron completos.
+En `resultados.json` están la cobertura de cada cruce y los identificadores de los documentos con alguna coincidencia, sin su texto. Todos los orígenes se leyeron completos.
 
 Como control positivo se añadieron 64 frases de 13 palabras sacadas del propio corpus: 32 cruzan el corte entre dos bloques y 32 terminan justo antes de un `<eos>`. Se encontraron las 64.
 
@@ -47,8 +59,4 @@ Las frases de COPA y XCOPA suelen tener menos de 13 palabras, así que se cruzar
 | 7 | 210 / 294 / 84 | 1 / 4 / 0 |
 | 8 o más | 262 / 518 / 25 | 1 / 2 / 0 |
 
-Las coincidencias bajan del 12 % al 0,4 % al alargar la frase y son expresiones corrientes («Perdí la noción del tiempo», «El parlament va aprovar el projecte de llei»). Una copia de la tarea daría la misma proporción en todas las longitudes. Ningún ejemplo aparece con más de dos frases enteras, y los 8 que tienen dos son frases genéricas.
-
-## Material de terceros
-
-`resultados.json` incluye, como ejemplo, hasta 3 de los 13-gramas encontrados en cada documento. Vienen de las tareas evaluadas, que conservan sus licencias.
+Las coincidencias bajan del 12 % al 0,4 % al alargar la frase y son expresiones corrientes de cinco a ocho palabras. Una copia de la tarea daría la misma proporción en todas las longitudes. Ningún ejemplo aparece con más de dos frases enteras, y los 8 que tienen dos son frases genéricas.
