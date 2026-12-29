@@ -7,12 +7,13 @@
 Lee por rangos los parquet (sin guardarlos en disco) y marca qué 13-gramas del texto de prueba
 aparecen en el corpus. Escribe, por documento, la fracción de sus 13-gramas encontrada.
 
-Uso: uv run descontaminar.py PRUEBA.jsonl INFORME.json PRESUPUESTO_GB ORIGEN [ORIGEN ...]
+Uso: uv run descontaminar.py [--n=N] PRUEBA.jsonl INFORME.json PRESUPUESTO_GB ORIGEN [ORIGEN ...]
   ORIGEN = repo:ruta_dentro_del_repo[:col1+col2] para corpus de texto (un parquet o una carpeta de
            parquets; columnas de texto a leer, por defecto text), o
            repo@revisión:carpeta:tokens:tokenizer.json para los bloques de parametro-golfo-train: se
            leen enteros y en orden, y se reconstruyen los documentos antes de decodificarlos.
   PRESUPUESTO_GB = GB comprimidos de esas columnas que se leen de cada corpus de texto; 0 = todo
+  --n = longitud de los n-gramas, 13 por defecto (las frases de COPA son más cortas)
 """
 import hashlib
 import json
@@ -57,9 +58,9 @@ _BI = set()
 _TOK = None
 
 
-def _init(ng, bi, tokenizador=None):
-    global _NG, _BI, _TOK
-    _NG, _BI = ng, bi
+def _init(n, ng, bi, tokenizador=None):
+    global N, _NG, _BI, _TOK
+    N, _NG, _BI = n, ng, bi
     _TOK = Tokenizer.from_file(tokenizador) if tokenizador else None
 
 
@@ -183,7 +184,7 @@ def tareas(origen, presupuesto, rng):
 def cruzar_texto(origen, presupuesto, rng, todos, bigramas):
     lista, leido, total = tareas(origen, presupuesto, rng)
     hallados, filas = set(), 0
-    with Pool(4, initializer=_init, initargs=(todos, bigramas)) as pool:
+    with Pool(4, initializer=_init, initargs=(N, todos, bigramas)) as pool:
         for h, n in pool.imap_unordered(_buscar, lista):
             hallados |= h
             filas += n
@@ -233,7 +234,7 @@ def cruzar_bloques(origen, todos, bigramas):
         yield trozo
 
     hallados = set()
-    with Pool(4, initializer=_init, initargs=(todos, bigramas, tokenizador)) as pool:
+    with Pool(4, initializer=_init, initargs=(N, todos, bigramas, tokenizador)) as pool:
         for h in pool.imap_unordered(_buscar_docs, trozos()):
             en_vuelo.release()
             hallados |= h
@@ -243,15 +244,19 @@ def cruzar_bloques(origen, todos, bigramas):
 
 
 def main():
-    if len(sys.argv) < 5:
+    global N
+    args = sys.argv[1:]
+    if args and args[0].startswith("--n="):
+        N = int(args.pop(0)[4:])
+    if len(args) < 4:
         raise SystemExit(__doc__)
-    prueba, informe, presupuesto_gb, *origenes = sys.argv[1:]
+    prueba, informe, presupuesto_gb, *origenes = args
     presupuesto = int(float(presupuesto_gb) * 1e9)
     docs = [json.loads(l) for l in open(prueba, encoding="utf-8")]
     por_doc = [ngramas(palabras(d["text"])) for d in docs]
     todos = set().union(*por_doc)
     bigramas = {tuple(g.split(" ", 2)[:2]) for g in todos}
-    print(f"{len(docs)} documentos, {len(todos)} 13-gramas distintos", file=sys.stderr)
+    print(f"{len(docs)} documentos, {len(todos)} {N}-gramas distintos", file=sys.stderr)
 
     rng = random.Random("spanislm-descontaminar")
     hallados, cobertura = set(), []
@@ -265,7 +270,7 @@ def main():
         hallados |= h
         cobertura.append(cob)
         print(f"{origen}: {cob['documentos_leidos']} documentos, "
-              f"{len(hallados)} 13-gramas encontrados hasta ahora", file=sys.stderr)
+              f"{len(hallados)} {N}-gramas encontrados hasta ahora", file=sys.stderr)
 
     resultado = []
     for d, ng in zip(docs, por_doc):

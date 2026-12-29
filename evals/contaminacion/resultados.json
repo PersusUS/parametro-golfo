@@ -543,5 +543,632 @@
  "control_positivo_corpus_golfo": {
   "documentos_cruzados": 64,
   "documentos_encontrados_enteros": 64
+ },
+ "copa_xcopa_frases_vs_corpus_golfo": {
+  "por_longitud": {
+   "5_palabras": {
+    "es": {
+     "frases": 348,
+     "enteras_en_corpus": 44
+    },
+    "ca": {
+     "frases": 307,
+     "enteras_en_corpus": 34
+    },
+    "eu": {
+     "frases": 446,
+     "enteras_en_corpus": 6
+    }
+   },
+   "6_palabras": {
+    "es": {
+     "frases": 311,
+     "enteras_en_corpus": 15
+    },
+    "ca": {
+     "frases": 352,
+     "enteras_en_corpus": 6
+    },
+    "eu": {
+     "frases": 190,
+     "enteras_en_corpus": 0
+    }
+   },
+   "7_palabras": {
+    "es": {
+     "frases": 210,
+     "enteras_en_corpus": 1
+    },
+    "ca": {
+     "frases": 294,
+     "enteras_en_corpus": 4
+    },
+    "eu": {
+     "frases": 84,
+     "enteras_en_corpus": 0
+    }
+   },
+   "8+_palabras": {
+    "es": {
+     "frases": 262,
+     "enteras_en_corpus": 1
+    },
+    "ca": {
+     "frases": 518,
+     "enteras_en_corpus": 2
+    },
+    "eu": {
+     "frases": 25,
+     "enteras_en_corpus": 0
+    }
+   }
+  },
+  "frases_enteras_en_corpus": [
+   {
+    "title": "es/copa/test/11/frase2",
+    "palabras": 5,
+    "text": "Se perdió en sus pensamientos."
+   },
+   {
+    "title": "es/copa/test/14/frase2",
+    "palabras": 5,
+    "text": "Estuvo expuesto a la enfermedad."
+   },
+   {
+    "title": "es/copa/test/14/frase3",
+    "palabras": 5,
+    "text": "Se recuperó de la enfermedad."
+   },
+   {
+    "title": "es/copa/test/31/frase3",
+    "palabras": 5,
+    "text": "La película recibió malas críticas."
+   },
+   {
+    "title": "es/copa/test/61/frase2",
+    "palabras": 5,
+    "text": "Fue despedida de su puesto."
+   },
+   {
+    "title": "es/copa/test/71/frase1",
+    "palabras": 5,
+    "text": "La mujer se quedó dormida."
+   },
+   {
+    "title": "es/copa/test/72/frase2",
+    "palabras": 5,
+    "text": "Se sentó a la sombra."
+   },
+   {
+    "title": "es/copa/test/79/frase3",
+    "palabras": 5,
+    "text": "Se estrelló contra una valla."
+   },
+   {
+    "title": "es/copa/test/89/frase2",
+    "palabras": 5,
+    "text": "Montó una tienda de campaña."
+   },
+   {
+    "title": "es/copa/test/98/frase1",
+    "palabras": 5,
+    "text": "Subimos a la montaña rusa."
+   },
+   {
+    "title": "es/copa/test/131/frase2",
+    "palabras": 5,
+    "text": "Quedó paralítica en un accidente."
+   },
+   {
+    "title": "es/copa/test/184/frase3",
+    "palabras": 5,
+    "text": "Estaba fuera de la ciudad."
+   },
+   {
+    "title": "es/copa/test/194/frase2",
+    "palabras": 5,
+    "text": "El volcán entró en erupción."
+   },
+   {
+    "title": "es/copa/test/199/frase2",
+    "palabras": 5,
+    "text": "La casa estaba en llamas."
+   },
+   {
+    "title": "es/copa/test/215/frase3",
+    "palabras": 5,
+    "text": "Se cayó de la escalera."
+   },
+   {
+    "title": "es/copa/test/235/frase2",
+    "palabras": 5,
+    "text": "Me arrodillé en el suelo."
+   },
+   {
+    "title": "es/copa/test/257/frase2",
+    "palabras": 5,
+    "text": "Dio a luz al bebé."
+   },
+   {
+    "title": "es/copa/test/266/frase2",
+    "palabras": 5,
+    "text": "Puse los ojos en blanco."
+   },
+   {
+    "title": "es/copa/test/276/frase2",
+    "palabras": 5,
+    "text": "Su familia pagó la fianza."
+   },
+   {
+    "title": "es/copa/test/287/frase3",
+    "palabras": 5,
+    "text": "Se cayó a la piscina."
+   },
+   {
+    "title": "es/copa/test/289/frase2",
+    "palabras": 5,
+    "text": "Lo metieron en la cárcel."
+   },
+   {
+    "title": "es/copa/test/316/frase3",
+    "palabras": 5,
+    "text": "Bebí un vaso de agua."
+   },
+   {
+    "title": "es/copa/test/324/frase1",
+    "palabras": 5,
+    "text": "El jugador se mostró confiado."
+   },
+   {
+    "title": "es/copa/test/333/frase3",
+    "palabras": 5,
+    "text": "Sufrió un ataque al corazón."
+   },
+   {
+    "title": "es/copa/test/348/frase2",
+    "palabras": 5,
+    "text": "Fue alcanzada por un rayo."
+   },
+   {
+    "title": "es/copa/test/352/frase3",
+    "palabras": 5,
+    "text": "Perdí la noción del tiempo."
+   },
+   {
+    "title": "es/copa/test/379/frase1",
+    "palabras": 5,
+    "text": "Perdí la noción del tiempo."
+   },
+   {
+    "title": "es/copa/test/388/frase2",
+    "palabras": 5,
+    "text": "Ella se encogió de hombros."
+   },
+   {
+    "title": "es/copa/test/397/frase3",
+    "palabras": 5,
+    "text": "Estaba de acuerdo con él."
+   },
+   {
+    "title": "es/copa/test/403/frase3",
+    "palabras": 5,
+    "text": "Tuvo un accidente de coche."
+   },
+   {
+    "title": "es/copa/test/416/frase2",
+    "palabras": 5,
+    "text": "Su mujer dio a luz."
+   },
+   {
+    "title": "es/copa/test/443/frase2",
+    "palabras": 5,
+    "text": "Se acercaba a la estación."
+   },
+   {
+    "title": "es/copa/test/457/frase3",
+    "palabras": 5,
+    "text": "El conductor tocó el claxon."
+   },
+   {
+    "title": "es/copa/test/469/frase3",
+    "palabras": 5,
+    "text": "La guardé en la nevera."
+   },
+   {
+    "title": "es/copa/test/496/frase3",
+    "palabras": 5,
+    "text": "Se me ocurrió una solución."
+   },
+   {
+    "title": "es/copa/validation/15/frase3",
+    "palabras": 5,
+    "text": "El jurado anunció su veredicto."
+   },
+   {
+    "title": "es/copa/validation/17/frase3",
+    "palabras": 5,
+    "text": "Se escaparon de la cárcel."
+   },
+   {
+    "title": "es/copa/validation/21/frase2",
+    "palabras": 5,
+    "text": "Mi corazón latía con fuerza."
+   },
+   {
+    "title": "es/copa/validation/25/frase2",
+    "palabras": 5,
+    "text": "Superó el límite de velocidad."
+   },
+   {
+    "title": "es/copa/validation/45/frase3",
+    "palabras": 5,
+    "text": "Fue excomulgado de la Iglesia."
+   },
+   {
+    "title": "es/copa/validation/70/frase3",
+    "palabras": 5,
+    "text": "Él le dio las gracias."
+   },
+   {
+    "title": "es/copa/validation/74/frase2",
+    "palabras": 5,
+    "text": "Hizo campaña para la reelección."
+   },
+   {
+    "title": "es/copa/validation/76/frase2",
+    "palabras": 5,
+    "text": "El presidente vetó la ley."
+   },
+   {
+    "title": "es/copa/validation/93/frase1",
+    "palabras": 5,
+    "text": "La mujer se hizo famosa."
+   },
+   {
+    "title": "ca/copa/test/11/frase2",
+    "palabras": 5,
+    "text": "Va patir una commoció cerebral."
+   },
+   {
+    "title": "ca/copa/test/43/frase1",
+    "palabras": 5,
+    "text": "La porta es va obrir."
+   },
+   {
+    "title": "ca/copa/test/43/frase2",
+    "palabras": 5,
+    "text": "La porta es va tancar."
+   },
+   {
+    "title": "ca/copa/test/70/frase2",
+    "palabras": 5,
+    "text": "Estava ple de males herbes."
+   },
+   {
+    "title": "ca/copa/test/72/frase2",
+    "palabras": 5,
+    "text": "Va anar a la platja."
+   },
+   {
+    "title": "ca/copa/test/87/frase1",
+    "palabras": 5,
+    "text": "Vaig cridar el seu nom."
+   },
+   {
+    "title": "ca/copa/test/115/frase2",
+    "palabras": 5,
+    "text": "Es va treure les sabates."
+   },
+   {
+    "title": "ca/copa/test/125/frase0",
+    "palabras": 5,
+    "text": "Plovia a bots i barrals."
+   },
+   {
+    "title": "ca/copa/test/153/frase0",
+    "palabras": 5,
+    "text": "El cotxe es va avariar."
+   },
+   {
+    "title": "ca/copa/test/160/frase1",
+    "palabras": 5,
+    "text": "Va anar a la granja."
+   },
+   {
+    "title": "ca/copa/test/189/frase2",
+    "palabras": 5,
+    "text": "Vaig trucar a la policia."
+   },
+   {
+    "title": "ca/copa/test/222/frase1",
+    "palabras": 5,
+    "text": "Li vaig donar la mà."
+   },
+   {
+    "title": "ca/copa/test/222/frase2",
+    "palabras": 5,
+    "text": "Li vaig donar una bufetada."
+   },
+   {
+    "title": "ca/copa/test/246/frase2",
+    "palabras": 5,
+    "text": "Vaig aconseguir el meu objectiu."
+   },
+   {
+    "title": "ca/copa/test/249/frase2",
+    "palabras": 5,
+    "text": "Va navegar cap al port."
+   },
+   {
+    "title": "ca/copa/test/289/frase2",
+    "palabras": 5,
+    "text": "Va ser condemnat per assassinat."
+   },
+   {
+    "title": "ca/copa/test/348/frase1",
+    "palabras": 5,
+    "text": "Un llamp el va tocar."
+   },
+   {
+    "title": "ca/copa/test/354/frase1",
+    "palabras": 5,
+    "text": "Es va quedar sense benzina."
+   },
+   {
+    "title": "ca/copa/test/373/frase1",
+    "palabras": 5,
+    "text": "Vaig anar al centre comercial."
+   },
+   {
+    "title": "ca/copa/test/387/frase1",
+    "palabras": 5,
+    "text": "Li van amputar la cama."
+   },
+   {
+    "title": "ca/copa/test/417/frase0",
+    "palabras": 5,
+    "text": "L'home es va graduar."
+   },
+   {
+    "title": "ca/copa/test/433/frase1",
+    "palabras": 5,
+    "text": "Els seus pares van morir."
+   },
+   {
+    "title": "ca/copa/test/434/frase1",
+    "palabras": 5,
+    "text": "Hi va haver un tsunami."
+   },
+   {
+    "title": "ca/copa/test/485/frase2",
+    "palabras": 5,
+    "text": "El foc es va apagar."
+   },
+   {
+    "title": "ca/copa/validation/17/frase2",
+    "palabras": 5,
+    "text": "Van escapar de la presó."
+   },
+   {
+    "title": "ca/copa/validation/27/frase2",
+    "palabras": 5,
+    "text": "El sol es va pondre."
+   },
+   {
+    "title": "ca/copa/validation/31/frase2",
+    "palabras": 5,
+    "text": "Es va trencar la cama."
+   },
+   {
+    "title": "ca/copa/validation/34/frase1",
+    "palabras": 5,
+    "text": "L'ou es va trencar."
+   },
+   {
+    "title": "ca/copa/validation/38/frase2",
+    "palabras": 5,
+    "text": "Va cancel·lar el casament."
+   },
+   {
+    "title": "ca/copa/validation/74/frase2",
+    "palabras": 5,
+    "text": "Va ser destituït del càrrec."
+   },
+   {
+    "title": "ca/copa/validation/84/frase0",
+    "palabras": 5,
+    "text": "La dona va ser detinguda."
+   },
+   {
+    "title": "ca/copa/validation/85/frase2",
+    "palabras": 5,
+    "text": "Va votar a les eleccions."
+   },
+   {
+    "title": "ca/copa/validation/94/frase2",
+    "palabras": 5,
+    "text": "Es va fer un tatuatge."
+   },
+   {
+    "title": "ca/copa/validation/95/frase2",
+    "palabras": 5,
+    "text": "Vaig anar a un concert."
+   },
+   {
+    "title": "eu/xcopa/xcopa_test.jsonl/31/frase2",
+    "palabras": 5,
+    "text": "Filmak kritika txarrak jaso zituen."
+   },
+   {
+    "title": "eu/xcopa/xcopa_test.jsonl/56/frase2",
+    "palabras": 5,
+    "text": "Protesta batean hartu zuen parte."
+   },
+   {
+    "title": "eu/xcopa/xcopa_test.jsonl/113/frase1",
+    "palabras": 5,
+    "text": "Lan baldintza hobeak nahi zituzten."
+   },
+   {
+    "title": "eu/xcopa/xcopa_test.jsonl/125/frase0",
+    "palabras": 5,
+    "text": "Euria barra-barra ari zuen."
+   },
+   {
+    "title": "eu/xcopa/xcopa_test.jsonl/492/frase0",
+    "palabras": 5,
+    "text": "Ilaran itxaron behar izan nuen."
+   },
+   {
+    "title": "eu/xcopa/xcopa_validation.jsonl/38/frase2",
+    "palabras": 5,
+    "text": "Bertan behera utzi zuen ezkontza."
+   },
+   {
+    "title": "es/copa/test/21/frase2",
+    "palabras": 6,
+    "text": "Contrató a un director de campaña."
+   },
+   {
+    "title": "es/copa/test/48/frase1",
+    "palabras": 6,
+    "text": "La cajera abrió la caja registradora."
+   },
+   {
+    "title": "es/copa/test/50/frase2",
+    "palabras": 6,
+    "text": "Echaba de menos a sus padres."
+   },
+   {
+    "title": "es/copa/test/50/frase3",
+    "palabras": 6,
+    "text": "Era la hora de la merienda."
+   },
+   {
+    "title": "es/copa/test/71/frase2",
+    "palabras": 6,
+    "text": "Pasó la noche en un hotel."
+   },
+   {
+    "title": "es/copa/test/95/frase3",
+    "palabras": 6,
+    "text": "Iba a ir a la universidad."
+   },
+   {
+    "title": "es/copa/test/105/frase1",
+    "palabras": 6,
+    "text": "Las puertas del ascensor se abrieron."
+   },
+   {
+    "title": "es/copa/test/107/frase3",
+    "palabras": 6,
+    "text": "El calentador de agua se rompió."
+   },
+   {
+    "title": "es/copa/test/118/frase2",
+    "palabras": 6,
+    "text": "Perdió el apoyo de los votantes."
+   },
+   {
+    "title": "es/copa/test/161/frase1",
+    "palabras": 6,
+    "text": "Me encontré con un viejo amigo."
+   },
+   {
+    "title": "es/copa/test/276/frase1",
+    "palabras": 6,
+    "text": "El hombre fue puesto en libertad."
+   },
+   {
+    "title": "es/copa/test/312/frase3",
+    "palabras": 6,
+    "text": "Se mudó a una nueva ciudad."
+   },
+   {
+    "title": "es/copa/test/364/frase3",
+    "palabras": 6,
+    "text": "El público se puso en pie."
+   },
+   {
+    "title": "es/copa/test/498/frase3",
+    "palabras": 6,
+    "text": "Hizo una apuesta con sus amigos."
+   },
+   {
+    "title": "es/copa/validation/54/frase2",
+    "palabras": 6,
+    "text": "Empezó a ir a la escuela."
+   },
+   {
+    "title": "ca/copa/test/169/frase1",
+    "palabras": 6,
+    "text": "Vaig anar a dormir d'hora."
+   },
+   {
+    "title": "ca/copa/test/194/frase1",
+    "palabras": 6,
+    "text": "El volcà va entrar en erupció."
+   },
+   {
+    "title": "ca/copa/test/289/frase1",
+    "palabras": 6,
+    "text": "El van enviar a la presó."
+   },
+   {
+    "title": "ca/copa/test/397/frase2",
+    "palabras": 6,
+    "text": "Vaig estar d'acord amb ell."
+   },
+   {
+    "title": "ca/copa/test/416/frase2",
+    "palabras": 6,
+    "text": "La seva dona el va deixar."
+   },
+   {
+    "title": "ca/copa/test/473/frase2",
+    "palabras": 6,
+    "text": "L'home va agafar el telèfon."
+   },
+   {
+    "title": "es/copa/validation/76/frase3",
+    "palabras": 7,
+    "text": "El congreso aprobó el proyecto de ley."
+   },
+   {
+    "title": "ca/copa/test/177/frase1",
+    "palabras": 7,
+    "text": "Va sonar el timbre de la porta."
+   },
+   {
+    "title": "ca/copa/test/207/frase0",
+    "palabras": 7,
+    "text": "Va sonar el timbre de la porta."
+   },
+   {
+    "title": "ca/copa/test/333/frase2",
+    "palabras": 7,
+    "text": "Ell va patir un atac de cor."
+   },
+   {
+    "title": "ca/copa/validation/54/frase1",
+    "palabras": 7,
+    "text": "Va començar a assistir a l'escola."
+   },
+   {
+    "title": "es/copa/test/371/frase2",
+    "palabras": 8,
+    "text": "Se encontró con un amigo de la infancia."
+   },
+   {
+    "title": "ca/copa/test/95/frase1",
+    "palabras": 8,
+    "text": "Va ser donat d'alta de l'exèrcit."
+   },
+   {
+    "title": "ca/copa/validation/76/frase2",
+    "palabras": 8,
+    "text": "El parlament va aprovar el projecte de llei."
+   }
+  ]
  }
 }

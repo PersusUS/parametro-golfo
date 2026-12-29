@@ -38,7 +38,16 @@ Las 43 coincidencias con el corpus son PAWS (27 es, 2 ca, 1 gl), Belebele (6 es,
 
 Los candidatos de mid-training son EuroMultiSynth-Instruct (es, ca, gl, eu), Math-Enrich-Multilingual (es, ca) y StackOverflow en español de `HuggingFaceTB/stackexchange_2025_md`.
 
-Las frases de COPA y XCOPA suelen tener menos de 13 palabras, así que este método apenas puede detectar copias en esas tareas.
+Las frases de COPA y XCOPA suelen tener menos de 13 palabras, así que se cruzaron aparte: cada premisa y cada opción como documento propio, con `--n` igual a su número de palabras (5, 6 o 7) para buscarla entera, y con `--n=8` las de 8 palabras o más. Se quedaron fuera las de menos de 5 palabras.
+
+| Palabras | Frases (es / ca / eu) | Enteras en el corpus |
+|---|---|---|
+| 5 | 348 / 307 / 446 | 44 / 34 / 6 |
+| 6 | 311 / 352 / 190 | 15 / 6 / 0 |
+| 7 | 210 / 294 / 84 | 1 / 4 / 0 |
+| 8 o más | 262 / 518 / 25 | 1 / 2 / 0 |
+
+Las coincidencias bajan del 12 % al 0,4 % al alargar la frase y son expresiones corrientes («Perdí la noción del tiempo», «El parlament va aprovar el projecte de llei»). Una copia de la tarea daría la misma proporción en todas las longitudes. Ningún ejemplo aparece con más de dos frases enteras, y los 8 que tienen dos son frases genéricas.
 
 ## Material de terceros
 
