@@ -3,9 +3,11 @@
 Comprueba si el texto de una prueba aparece en un corpus de entrenamiento de Hugging Face. Se buscan 13-gramas de palabras tras normalizar con NFKC y pasar a minúsculas. Los parquet se leen por rangos, sin descargarlos.
 
 - `extraer_bench.py` saca todos los ejemplos de las tareas de IberoBench del golfo (menos el split train) de una lengua.
-- `descontaminar.py` cruza un `.jsonl` con `title` y `text` contra uno o varios orígenes y da, por documento, la fracción de sus 13-gramas que aparece. Si el origen guarda ids de tokens, los decodifica con el tokenizador que se le pase.
+- `descontaminar.py` cruza un `.jsonl` con `title` y `text` contra uno o varios orígenes y da, por documento, la fracción de sus 13-gramas que aparece. Falla si no lee ningún documento.
 
-Necesita [uv](https://docs.astral.sh/uv/). El cruce contra el corpus completo lee 3,3 GB.
+Con los bloques de `parametro-golfo-train` no basta con decodificar cada fila: los documentos se cortan entre bloques y terminan en `<eos>`. El script rehace el orden de los bloques de cada flujo como `block_plan()` de [build.py](https://huggingface.co/datasets/rubenfb23/parametro-golfo-train/blob/afaac338583a34e7437504a26f2bfb12f7424285/build.py), une los consecutivos, corta en `<eos>` y decodifica cada documento por separado. Si un bloque no continúa su flujo, se detiene.
+
+Necesita [uv](https://docs.astral.sh/uv/). El cruce contra el corpus completo lee 3,3 GB, rehace 2.503.434 documentos y tarda unos 10 minutos con 4 procesos. Las pruebas están en `tests/test_contaminacion.py`.
 
 ## Reproducir
 
@@ -23,6 +25,8 @@ uv run evals/contaminacion/descontaminar.py examen.jsonl examen_corpus.json 0 $C
 ## Resultados
 
 En `resultados.json` están la cobertura de cada cruce y solo los documentos con alguna coincidencia. Todos los orígenes se leyeron completos.
+
+Como control positivo se añadieron 64 frases de 13 palabras sacadas del propio corpus: 32 cruzan el corte entre dos bloques y 32 terminan justo antes de un `<eos>`. Se encontraron las 64.
 
 | Cruce | Documentos | Con algún 13-grama | ≥ 20 % | ≥ 50 % |
 |---|---|---|---|---|

@@ -2,36 +2,11 @@
  "benchmarks_vs_corpus_golfo": {
   "cobertura": [
    {
-    "origen": "rubenfb23/parametro-golfo-train@afaac338583a34e7437504a26f2bfb12f7424285:data/train-00000-of-00004.parquet:tokens:tokenizer/spanislm-16k-baseline/tokenizer.json",
-    "lotes": 5,
-    "gb_comprimidos_leidos": 0.83,
-    "gb_comprimidos_total": 0.83,
+    "origen": "rubenfb23/parametro-golfo-train@afaac338583a34e7437504a26f2bfb12f7424285:data:tokens:tokenizer/spanislm-16k-baseline/tokenizer.json",
+    "bloques": 2000000,
+    "gb_comprimidos_leidos": 3.31,
     "fraccion_leida": 1.0,
-    "documentos_leidos": 500000
-   },
-   {
-    "origen": "rubenfb23/parametro-golfo-train@afaac338583a34e7437504a26f2bfb12f7424285:data/train-00001-of-00004.parquet:tokens:tokenizer/spanislm-16k-baseline/tokenizer.json",
-    "lotes": 5,
-    "gb_comprimidos_leidos": 0.83,
-    "gb_comprimidos_total": 0.83,
-    "fraccion_leida": 1.0,
-    "documentos_leidos": 500000
-   },
-   {
-    "origen": "rubenfb23/parametro-golfo-train@afaac338583a34e7437504a26f2bfb12f7424285:data/train-00002-of-00004.parquet:tokens:tokenizer/spanislm-16k-baseline/tokenizer.json",
-    "lotes": 5,
-    "gb_comprimidos_leidos": 0.83,
-    "gb_comprimidos_total": 0.83,
-    "fraccion_leida": 1.0,
-    "documentos_leidos": 500000
-   },
-   {
-    "origen": "rubenfb23/parametro-golfo-train@afaac338583a34e7437504a26f2bfb12f7424285:data/train-00003-of-00004.parquet:tokens:tokenizer/spanislm-16k-baseline/tokenizer.json",
-    "lotes": 5,
-    "gb_comprimidos_leidos": 0.83,
-    "gb_comprimidos_total": 0.83,
-    "fraccion_leida": 1.0,
-    "documentos_leidos": 500000
+    "documentos_leidos": 2503434
    }
   ],
   "documentos_cruzados": 54753,
@@ -475,36 +450,11 @@
  "examen_v1_2_vs_corpus_golfo": {
   "cobertura": [
    {
-    "origen": "rubenfb23/parametro-golfo-train@afaac338583a34e7437504a26f2bfb12f7424285:data/train-00000-of-00004.parquet:tokens:tokenizer/spanislm-16k-baseline/tokenizer.json",
-    "lotes": 5,
-    "gb_comprimidos_leidos": 0.83,
-    "gb_comprimidos_total": 0.83,
+    "origen": "rubenfb23/parametro-golfo-train@afaac338583a34e7437504a26f2bfb12f7424285:data:tokens:tokenizer/spanislm-16k-baseline/tokenizer.json",
+    "bloques": 2000000,
+    "gb_comprimidos_leidos": 3.31,
     "fraccion_leida": 1.0,
-    "documentos_leidos": 500000
-   },
-   {
-    "origen": "rubenfb23/parametro-golfo-train@afaac338583a34e7437504a26f2bfb12f7424285:data/train-00001-of-00004.parquet:tokens:tokenizer/spanislm-16k-baseline/tokenizer.json",
-    "lotes": 5,
-    "gb_comprimidos_leidos": 0.83,
-    "gb_comprimidos_total": 0.83,
-    "fraccion_leida": 1.0,
-    "documentos_leidos": 500000
-   },
-   {
-    "origen": "rubenfb23/parametro-golfo-train@afaac338583a34e7437504a26f2bfb12f7424285:data/train-00002-of-00004.parquet:tokens:tokenizer/spanislm-16k-baseline/tokenizer.json",
-    "lotes": 5,
-    "gb_comprimidos_leidos": 0.83,
-    "gb_comprimidos_total": 0.83,
-    "fraccion_leida": 1.0,
-    "documentos_leidos": 500000
-   },
-   {
-    "origen": "rubenfb23/parametro-golfo-train@afaac338583a34e7437504a26f2bfb12f7424285:data/train-00003-of-00004.parquet:tokens:tokenizer/spanislm-16k-baseline/tokenizer.json",
-    "lotes": 5,
-    "gb_comprimidos_leidos": 0.83,
-    "gb_comprimidos_total": 0.83,
-    "fraccion_leida": 1.0,
-    "documentos_leidos": 500000
+    "documentos_leidos": 2503434
    }
   ],
   "documentos_cruzados": 600,
@@ -589,5 +539,9 @@
   ],
   "documentos_cruzados": 12764,
   "documentos_con_coincidencias": []
+ },
+ "control_positivo_corpus_golfo": {
+  "documentos_cruzados": 64,
+  "documentos_encontrados_enteros": 64
  }
 }
