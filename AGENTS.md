@@ -31,7 +31,7 @@ Para comprobar la evaluación y la reanudación sin GPU ni descarga de datos, ej
 
 El examen de BPB está en `evals/bpb_heldout/data/` y no necesita preparación. No se puede usar para entrenar.
 
-Se entrena solo con [rubenfb23/parametro-golfo-train](https://huggingface.co/datasets/rubenfb23/parametro-golfo-train) en la revisión `afaac338583a34e7437504a26f2bfb12f7424285`. No lo sustituyas por otros datos ni lo barajes. El minigolfo son las primeras 500.000 filas, que están en el primer fichero, y el golfo son las 2.000.000.
+Se entrena solo con [rubenfb23/parametro-golfo-train](https://huggingface.co/datasets/rubenfb23/parametro-golfo-train) en la revisión `afaac338583a34e7437504a26f2bfb12f7424285`. No lo sustituyas por otros datos ni lo barajes. El baseline del minigolfo lee las primeras 500.000 filas, que están en el primer fichero, y el del golfo las 2.000.000. Se puede seguir leyendo en orden mientras no se pase de los FLOPs; al agotar el dataset se vuelve a empezar en el mismo orden y se declaran las filas repetidas.
 
 Para descargar el minigolfo (unos 830 MB):
 
